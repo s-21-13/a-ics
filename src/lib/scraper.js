@@ -38,11 +38,11 @@ export function eventEndMs(ev) {
   return Number.isFinite(end) ? end : eventStartMs(ev);
 }
 
-/** 双方对阵均未确定（TBD/待定）的占位比赛；单方未定仍保留 */
-export function hasUndecidedMatchup(ev) {
+/** 任一方对阵未确定（TBD/待定）的比赛 */
+export function hasTBDTeam(ev) {
   if (!ev || !('team1' in ev) || !('team2' in ev)) return false;
   const isTBD = value => /^(TBD|待定|to be determined)$/i.test(String(value ?? '').trim());
-  return isTBD(ev.team1) && isTBD(ev.team2);
+  return isTBD(ev.team1) || isTBD(ev.team2) || /TBD|待定/i.test(String(ev.title ?? ''));
 }
 
 /**
@@ -54,9 +54,9 @@ export function isUpcoming(ev, options = {}) {
     now = Date.now(),
     toleranceMs = DEFAULT_TOLERANCE_MS,
     lookaheadDays = LOOKAHEAD_DAYS,
-    hideUndecided = true,
+    hideTBD = true,
   } = options;
-  if (hideUndecided && hasUndecidedMatchup(ev)) return false;
+  if (hideTBD && hasTBDTeam(ev)) return false;
   const start = eventStartMs(ev);
   if (!Number.isFinite(start)) return false;
   return eventEndMs(ev) >= now - toleranceMs && start <= now + lookaheadDays * DAY_MS;
@@ -151,4 +151,4 @@ export class BaseScraper {
   }
 }
 
-export default { BaseScraper, filterUpcoming, isUpcoming, hasUndecidedMatchup, upcomingMonths, LOOKAHEAD_DAYS };
+export default { BaseScraper, filterUpcoming, isUpcoming, hasTBDTeam, upcomingMonths, LOOKAHEAD_DAYS };
