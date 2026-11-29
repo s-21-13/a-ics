@@ -5,1353 +5,1002 @@ PRODID:adamgibbons/ics
 METHOD:PUBLISH
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:valorant_val_mc_684611_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: FS vs FUT
-DTSTAMP:20260607T074532Z
-DTSTART:20260607T140000Z
-DTEND:20260607T170000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: FS vs FUT\n赛制: BO3\n阶段: 小组赛\n等级: \n预计时
-	长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_684611
+UID:valorant_val_mc_793636_1614ec0609a6@a-ics
+SUMMARY:VCT 2027：EMEA 启点赛 土耳其预选: Misa Esports vs FFE
+DTSTAMP:20261129T153200Z
+DTSTART:20261129T143000Z
+DTEND:20261129T173000Z
+DESCRIPTION:赛事: VCT 2027：EMEA 启点赛 土耳其预选\n对阵: Misa Esports vs FFE\n赛制: BO3\n
+	轮次: 首轮\n阶段: 小组赛 败者组 首轮\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_793636
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_684612_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: LEV vs GES
-DTSTAMP:20260607T074532Z
-DTSTART:20260607T170000Z
-DTEND:20260607T200000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: LEV vs GES\n赛制: BO3\n阶段: 小组赛\n等级: \n预计
-	时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_684612
+UID:valorant_val_mc_795584_f38358246b5f@a-ics
+SUMMARY:VCT 2027：EMEA开幕赛——欧洲资格赛: MDR vs EP
+DTSTAMP:20261129T153200Z
+DTSTART:20261129T160000Z
+DTEND:20261129T190000Z
+DESCRIPTION:赛事: VCT 2027：EMEA开幕赛——欧洲资格赛\n对阵: MDR vs EP\n赛制: BO3\n阶段: 小组赛\n等
+	级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_795584
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_684614_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260608T140000Z
-DTEND:20260608T170000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO3\n阶段: 小组赛\n等级: \n预计
-	时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_684614
+UID:valorant_val_mc_795586_7b9f028064d4@a-ics
+SUMMARY:VCT 2027：EMEA开幕赛——欧洲资格赛: WIP vs F9 Eicar
+DTSTAMP:20261129T153200Z
+DTSTART:20261129T160000Z
+DTEND:20261129T190000Z
+DESCRIPTION:赛事: VCT 2027：EMEA开幕赛——欧洲资格赛\n对阵: WIP vs F9 Eicar\n赛制: BO3\n阶段: 
+	小组赛\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_795586
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_684615_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260608T170000Z
-DTEND:20260608T200000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO3\n阶段: 小组赛\n等级: \n预计
-	时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_684615
+UID:valorant_val_mc_772853_9367095e5df5@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: BERG vs REH Gaming Orange
+DTSTAMP:20261129T153200Z
+DTSTART:20261129T170000Z
+DTEND:20261129T200000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: BERG vs REH Gaming Orange\n
+	赛制: BO3\n阶段: 小组赛\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_772853
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_684616_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260609T140000Z
-DTEND:20260609T170000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO3\n阶段: 小组赛\n等级: \n预计
-	时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_684616
+UID:valorant_val_mc_772852_80ab695b52fd@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: HooK Esport vs INT
+DTSTAMP:20261129T153200Z
+DTSTART:20261129T170000Z
+DTEND:20261129T200000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: HooK Esport vs INT\n赛制: BO3
+	\n阶段: 小组赛\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_772852
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_684617_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260609T170000Z
-DTEND:20260609T200000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO3\n阶段: 小组赛\n等级: \n预计
-	时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_684617
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_684618_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260610T140000Z
-DTEND:20260610T170000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO3\n阶段: 小组赛\n等级: \n预计
-	时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_684618
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_684619_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260610T170000Z
-DTEND:20260610T200000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO3\n阶段: 小组赛\n等级: \n预计
-	时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_684619
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_684633_1780818332791@a-ics
-SUMMARY:挑战者2026：东南亚分区2: LFH vs Trinity
-DTSTAMP:20260607T074532Z
-DTSTART:20260611T110000Z
-DTEND:20260611T140000Z
-DESCRIPTION:赛事: 挑战者2026：东南亚分区2\n对阵: LFH vs Trinity\n赛制: BO3\n等级: C级\n预计时长: 
-	3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_684633
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_684634_1780818332791@a-ics
-SUMMARY:挑战者2026：东南亚分区2: OAS vs BME
-DTSTAMP:20260607T074532Z
-DTSTART:20260611T130000Z
-DTEND:20260611T160000Z
-DESCRIPTION:赛事: 挑战者2026：东南亚分区2\n对阵: OAS vs BME\n赛制: BO3\n等级: C级\n预计时长: 3小时\
-	n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_684634
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_669119_1780818332791@a-ics
-SUMMARY:改变者联赛 2026 拉丁美洲 第二阶段: MYVRA vs FSX
-DTSTAMP:20260607T074532Z
-DTSTART:20260612T010000Z
-DTEND:20260612T040000Z
-DESCRIPTION:赛事: 改变者联赛 2026 拉丁美洲 第二阶段\n对阵: MYVRA vs FSX\n赛制: BO3\n阶段: 小组赛\n等
-	级: B级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_669119
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_670464_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260612T140000Z
-DTEND:20260612T170000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 首轮\n阶段: 淘汰赛 胜
-	者组 首轮\n等级: \n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_670464
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_670465_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260612T170000Z
-DTEND:20260612T200000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 首轮\n阶段: 淘汰赛 胜
-	者组 首轮\n等级: \n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_670465
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_669120_1780818332791@a-ics
-SUMMARY:改变者联赛 2026 拉丁美洲 第二阶段: AB3 GC vs AKV.GC
-DTSTAMP:20260607T074532Z
-DTSTART:20260613T010000Z
-DTEND:20260613T040000Z
-DESCRIPTION:赛事: 改变者联赛 2026 拉丁美洲 第二阶段\n对阵: AB3 GC vs AKV.GC\n赛制: BO3\n阶段: 小组
-	赛\n等级: B级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_669120
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_670466_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260613T140000Z
-DTEND:20260613T170000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 首轮\n阶段: 淘汰赛 胜
-	者组 首轮\n等级: \n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_670466
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_670467_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260613T170000Z
-DTEND:20260613T200000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 首轮\n阶段: 淘汰赛 胜
-	者组 首轮\n等级: \n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_670467
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_669121_1780818332791@a-ics
-SUMMARY:改变者联赛 2026 拉丁美洲 第二阶段: No Sweat Blossom vs BBC.GC
-DTSTAMP:20260607T074532Z
-DTSTART:20260614T010000Z
-DTEND:20260614T040000Z
-DESCRIPTION:赛事: 改变者联赛 2026 拉丁美洲 第二阶段\n对阵: No Sweat Blossom vs BBC.GC\n赛制: B
-	O3\n阶段: 小组赛\n等级: B级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_669121
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_670472_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260614T140000Z
-DTEND:20260614T170000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 首轮\n阶段: 淘汰赛 败
-	者组 首轮\n等级: \n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_670472
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_670473_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260614T170000Z
-DTEND:20260614T200000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 首轮\n阶段: 淘汰赛 败
-	者组 首轮\n等级: \n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_670473
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_670468_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260615T140000Z
-DTEND:20260615T170000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 半决赛\n阶段: 淘汰赛 
-	胜者组 半决赛\n等级: \n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_670468
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_670469_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260615T170000Z
-DTEND:20260615T200000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 半决赛\n阶段: 淘汰赛 
-	胜者组 半决赛\n等级: \n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_670469
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_670474_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260616T140000Z
-DTEND:20260616T170000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 第2轮\n阶段: 淘汰赛 
-	败者组 第2轮\n等级: \n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_670474
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_670475_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260616T170000Z
-DTEND:20260616T200000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 第2轮\n阶段: 淘汰赛 
-	败者组 第2轮\n等级: \n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_670475
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_686192_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: GGA vs ONG
-DTSTAMP:20260607T074532Z
-DTSTART:20260617T080000Z
-DTEND:20260617T110000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: GGA vs ONG\n赛制: BO3\n阶段: 小组赛\n等级: C级
-	\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686192
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_684629_1780818332791@a-ics
-SUMMARY:挑战者2026：东南亚分区2: 555 vs Jade Lions
-DTSTAMP:20260607T074532Z
-DTSTART:20260617T110000Z
-DTEND:20260617T140000Z
-DESCRIPTION:赛事: 挑战者2026：东南亚分区2\n对阵: 555 vs Jade Lions\n赛制: BO3\n等级: C级\n预计时
-	长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_684629
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_686193_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: SWT vs DK
-DTSTAMP:20260607T074532Z
-DTSTART:20260617T110000Z
-DTEND:20260617T140000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: SWT vs DK\n赛制: BO3\n阶段: 小组赛\n等级: C级\
-	n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686193
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_684630_1780818332791@a-ics
-SUMMARY:挑战者2026：东南亚分区2: FCY vs SPE
-DTSTAMP:20260607T074532Z
-DTSTART:20260617T130000Z
-DTEND:20260617T160000Z
-DESCRIPTION:赛事: 挑战者2026：东南亚分区2\n对阵: FCY vs SPE\n赛制: BO3\n等级: C级\n预计时长: 3小时\
-	n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_684630
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_676915_1780818332791@a-ics
-SUMMARY:挑战者2026：拉丁美洲南部ACE第二阶段: KRUS vs BESTIA
-DTSTAMP:20260607T074532Z
-DTSTART:20260617T190000Z
-DTEND:20260617T220000Z
-DESCRIPTION:赛事: 挑战者2026：拉丁美洲南部ACE第二阶段\n对阵: KRUS vs BESTIA\n赛制: BO3\n阶段: 小组赛
-	\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_676915
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_688228_1780818332791@a-ics
-SUMMARY:挑战者2026：北美ACE第三阶段: Division One vs EVX
-DTSTAMP:20260607T074532Z
-DTSTART:20260617T200000Z
-DTEND:20260617T230000Z
-DESCRIPTION:赛事: 挑战者2026：北美ACE第三阶段\n对阵: Division One vs EVX\n赛制: BO3\n阶段: 瑞士
-	轮\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_688228
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_688229_1780818332791@a-ics
-SUMMARY:挑战者2026：北美ACE第三阶段: Alliance Guardians vs Pigeons
-DTSTAMP:20260607T074532Z
-DTSTART:20260617T200000Z
-DTEND:20260617T230000Z
-DESCRIPTION:赛事: 挑战者2026：北美ACE第三阶段\n对阵: Alliance Guardians vs Pigeons\n赛制: B
-	O3\n阶段: 瑞士轮\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_688229
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_676916_1780818332791@a-ics
-SUMMARY:挑战者2026：拉丁美洲南部ACE第二阶段: UW vs KRÜ.B
-DTSTAMP:20260607T074532Z
-DTSTART:20260617T220000Z
-DTEND:20260618T010000Z
-DESCRIPTION:赛事: 挑战者2026：拉丁美洲南部ACE第二阶段\n对阵: UW vs KRÜ.B\n赛制: BO3\n阶段: 小组赛\n等
-	级: C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_676916
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_678050_1780818332791@a-ics
-SUMMARY:挑战者2026：拉美北ACE第二阶段: STREAMER vs FS
-DTSTAMP:20260607T074532Z
-DTSTART:20260617T220000Z
-DTEND:20260618T010000Z
-DESCRIPTION:赛事: 挑战者2026：拉美北ACE第二阶段\n对阵: STREAMER vs FS\n赛制: BO3\n阶段: 常规赛\n等
-	级: B级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_678050
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_688230_1780818332791@a-ics
-SUMMARY:挑战者2026：北美ACE第三阶段: Dynamo vs ROSE
-DTSTAMP:20260607T074532Z
-DTSTART:20260617T230000Z
-DTEND:20260618T020000Z
-DESCRIPTION:赛事: 挑战者2026：北美ACE第三阶段\n对阵: Dynamo vs ROSE\n赛制: BO3\n阶段: 瑞士轮\n等级
-	: C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_688230
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_688231_1780818332791@a-ics
-SUMMARY:挑战者2026：北美ACE第三阶段: FLY vs Evil Geniuses Academy
-DTSTAMP:20260607T074532Z
-DTSTART:20260617T230000Z
-DTEND:20260618T020000Z
-DESCRIPTION:赛事: 挑战者2026：北美ACE第三阶段\n对阵: FLY vs Evil Geniuses Academy\n赛制: BO
-	3\n阶段: 瑞士轮\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_688231
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_678051_1780818332791@a-ics
-SUMMARY:挑战者2026：拉美北ACE第二阶段: CHI vs LYON
-DTSTAMP:20260607T074532Z
-DTSTART:20260618T010000Z
-DTEND:20260618T040000Z
-DESCRIPTION:赛事: 挑战者2026：拉美北ACE第二阶段\n对阵: CHI vs LYON\n赛制: BO3\n阶段: 常规赛\n等级: 
-	B级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_678051
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_686194_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: XC vs ARETE
-DTSTAMP:20260607T074532Z
-DTSTART:20260618T080000Z
-DTEND:20260618T110000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: XC vs ARETE\n赛制: BO3\n阶段: 小组赛\n等级: C
-	级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686194
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_684635_1780818332791@a-ics
-SUMMARY:挑战者2026：东南亚分区2: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260618T110000Z
-DTEND:20260618T140000Z
-DESCRIPTION:赛事: 挑战者2026：东南亚分区2\n对阵: TBD vs TBD\n赛制: BO3\n等级: C级\n预计时长: 3小时\
-	n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_684635
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_686195_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: DRX.P vs T1A
-DTSTAMP:20260607T074532Z
-DTSTART:20260618T110000Z
-DTEND:20260618T140000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: DRX.P vs T1A\n赛制: BO3\n阶段: 小组赛\n等级: 
-	C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686195
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_684636_1780818332791@a-ics
-SUMMARY:挑战者2026：东南亚分区2: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260618T130000Z
-DTEND:20260618T160000Z
-DESCRIPTION:赛事: 挑战者2026：东南亚分区2\n对阵: TBD vs TBD\n赛制: BO3\n等级: C级\n预计时长: 3小时\
-	n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_684636
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_676917_1780818332791@a-ics
-SUMMARY:挑战者2026：拉丁美洲南部ACE第二阶段: 9z vs OXEN
-DTSTAMP:20260607T074532Z
-DTSTART:20260618T190000Z
-DTEND:20260618T220000Z
-DESCRIPTION:赛事: 挑战者2026：拉丁美洲南部ACE第二阶段\n对阵: 9z vs OXEN\n赛制: BO3\n阶段: 小组赛\n等级
-	: C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_676917
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_688233_1780818332791@a-ics
-SUMMARY:挑战者2026：北美ACE第三阶段: SRB vs Azure Dragon Gaming
-DTSTAMP:20260607T074532Z
-DTSTART:20260618T200000Z
-DTEND:20260618T230000Z
-DESCRIPTION:赛事: 挑战者2026：北美ACE第三阶段\n对阵: SRB vs Azure Dragon Gaming\n赛制: BO3\
-	n阶段: 瑞士轮\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_688233
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_688232_1780818332791@a-ics
-SUMMARY:挑战者2026：北美ACE第三阶段: NBG vs QOR
-DTSTAMP:20260607T074532Z
-DTSTART:20260618T200000Z
-DTEND:20260618T230000Z
-DESCRIPTION:赛事: 挑战者2026：北美ACE第三阶段\n对阵: NBG vs QOR\n赛制: BO3\n阶段: 瑞士轮\n等级: C级
-	\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_688232
-LOCATION:5EPlay 赛事平台
-STATUS:CONFIRMED
-CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
-END:VEVENT
-BEGIN:VEVENT
-UID:valorant_val_mc_676918_1780818332791@a-ics
-SUMMARY:挑战者2026：拉丁美洲南部ACE第二阶段: LEVA vs ShindeN
-DTSTAMP:20260607T074532Z
-DTSTART:20260618T220000Z
-DTEND:20260619T010000Z
-DESCRIPTION:赛事: 挑战者2026：拉丁美洲南部ACE第二阶段\n对阵: LEVA vs ShindeN\n赛制: BO3\n阶段: 小组
+UID:valorant_val_mc_772856_c311c36020ed@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: GSH vs SGE
+DTSTAMP:20261129T153200Z
+DTSTART:20261129T170000Z
+DTEND:20261129T200000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: GSH vs SGE\n赛制: BO3\n阶段: 小组
 	赛\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_676918
+URL:https://event.5eplay.com/val/session/val_mc_772856
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_678052_1780818332791@a-ics
-SUMMARY:挑战者2026：拉美北ACE第二阶段: Fuego vs CTR
-DTSTAMP:20260607T074532Z
-DTSTART:20260618T220000Z
-DTEND:20260619T010000Z
-DESCRIPTION:赛事: 挑战者2026：拉美北ACE第二阶段\n对阵: Fuego vs CTR\n赛制: BO3\n阶段: 常规赛\n等级:
-	 B级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_678052
+UID:valorant_val_mc_772855_5b159790d769@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: R4G vs Förma Boyz
+DTSTAMP:20261129T153200Z
+DTSTART:20261129T170000Z
+DTEND:20261129T200000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: R4G vs Förma Boyz\n赛制: BO3\
+	n阶段: 小组赛\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_772855
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_688235_1780818332791@a-ics
-SUMMARY:挑战者2026：北美ACE第三阶段: YFT vs NRGA
-DTSTAMP:20260607T074532Z
-DTSTART:20260618T230000Z
-DTEND:20260619T020000Z
-DESCRIPTION:赛事: 挑战者2026：北美ACE第三阶段\n对阵: YFT vs NRGA\n赛制: BO3\n阶段: 瑞士轮\n等级: C
-	级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_688235
+UID:valorant_val_mc_772858_23fcb9e94cf0@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: Brest Esport vs Lootlake City
+DTSTAMP:20261129T153200Z
+DTSTART:20261129T170000Z
+DTEND:20261129T200000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: Brest Esport vs Lootlake Ci
+	ty\n赛制: BO3\n阶段: 小组赛\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_772858
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_688234_1780818332791@a-ics
-SUMMARY:挑战者2026：北美ACE第三阶段: M80 vs SAD
-DTSTAMP:20260607T074532Z
-DTSTART:20260618T230000Z
-DTEND:20260619T020000Z
-DESCRIPTION:赛事: 挑战者2026：北美ACE第三阶段\n对阵: M80 vs SAD\n赛制: BO3\n阶段: 瑞士轮\n等级: C级
-	\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_688234
+UID:valorant_val_mc_793641_eacf0a3281ec@a-ics
+SUMMARY:VCT 2027：EMEA 启点赛 土耳其预选: team apanthe vs BJK
+DTSTAMP:20261129T153200Z
+DTSTART:20261129T173000Z
+DTEND:20261129T203000Z
+DESCRIPTION:赛事: VCT 2027：EMEA 启点赛 土耳其预选\n对阵: team apanthe vs BJK\n赛制: BO3\n
+	轮次: 首轮\n阶段: 小组赛 败者组 首轮\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_793641
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_678053_1780818332791@a-ics
-SUMMARY:挑战者2026：拉美北ACE第二阶段: AB3 vs LZR
-DTSTAMP:20260607T074532Z
-DTSTART:20260619T010000Z
-DTEND:20260619T040000Z
-DESCRIPTION:赛事: 挑战者2026：拉美北ACE第二阶段\n对阵: AB3 vs LZR\n赛制: BO3\n阶段: 常规赛\n等级: B
-	级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_678053
+UID:valorant_val_mc_795585_49f0d2fa2791@a-ics
+SUMMARY:VCT 2027：EMEA开幕赛——欧洲资格赛: JL vs MIR
+DTSTAMP:20261129T153200Z
+DTSTART:20261129T183000Z
+DTEND:20261129T213000Z
+DESCRIPTION:赛事: VCT 2027：EMEA开幕赛——欧洲资格赛\n对阵: JL vs MIR\n赛制: BO3\n阶段: 小组赛\n等
+	级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_795585
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_686197_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: GGA vs SWT
-DTSTAMP:20260607T074532Z
-DTSTART:20260619T080000Z
-DTEND:20260619T110000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: GGA vs SWT\n赛制: BO3\n阶段: 小组赛\n等级: C级
-	\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686197
+UID:valorant_val_mc_792048_73da04ea4488@a-ics
+SUMMARY:VCT 2027：美洲启点赛  巴西资格赛季后赛: NXT vs ELV
+DTSTAMP:20261129T153200Z
+DTSTART:20261129T200000Z
+DTEND:20261129T230000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛  巴西资格赛季后赛\n对阵: NXT vs ELV\n赛制: BO3\n轮次: 半决赛\
+	n阶段: 淘汰赛 胜者组 半决赛\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_792048
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_686196_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: ONG vs DK
-DTSTAMP:20260607T074532Z
-DTSTART:20260619T080000Z
-DTEND:20260619T110000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: ONG vs DK\n赛制: BO3\n阶段: 小组赛\n等级: C级\
-	n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686196
+UID:valorant_val_mc_792049_283eceafbd9b@a-ics
+SUMMARY:VCT 2027：美洲启点赛  巴西资格赛季后赛: TSD vs 2G
+DTSTAMP:20261129T153200Z
+DTSTART:20261129T230000Z
+DTEND:20261130T020000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛  巴西资格赛季后赛\n对阵: TSD vs 2G\n赛制: BO3\n轮次: 半决赛\n
+	阶段: 淘汰赛 胜者组 半决赛\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_792049
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_686198_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: T1A vs ARETE
-DTSTAMP:20260607T074532Z
-DTSTART:20260619T110000Z
-DTEND:20260619T140000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: T1A vs ARETE\n赛制: BO3\n阶段: 小组赛\n等级: 
-	C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686198
+UID:valorant_val_mc_794605_b48170763f73@a-ics
+SUMMARY:VCT 2027：太平洋开幕赛——东南亚资格赛1: MC3D Esports vs OAS
+DTSTAMP:20261129T153200Z
+DTSTART:20261130T100000Z
+DTEND:20261130T130000Z
+DESCRIPTION:赛事: VCT 2027：太平洋开幕赛——东南亚资格赛1\n对阵: MC3D Esports vs OAS\n赛制: BO3\
+	n轮次: 决赛\n阶段: 淘汰赛 败者组 决赛\n等级: B级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_794605
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_686199_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: XC vs DRX.P
-DTSTAMP:20260607T074532Z
-DTSTART:20260619T110000Z
-DTEND:20260619T140000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: XC vs DRX.P\n赛制: BO3\n阶段: 小组赛\n等级: C
-	级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686199
+UID:valorant_val_mc_795472_4f3be0e41f2b@a-ics
+SUMMARY:VCT 2027：太平洋开幕赛 - 泰国资格赛1: GODX vs MF TEAM
+DTSTAMP:20261129T153200Z
+DTSTART:20261130T110000Z
+DTEND:20261130T140000Z
+DESCRIPTION:赛事: VCT 2027：太平洋开幕赛 - 泰国资格赛1\n对阵: GODX vs MF TEAM\n赛制: BO3\n轮次:
+	 决赛\n阶段: 淘汰赛 败者组 决赛\n等级: B级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_795472
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_670470_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260619T130000Z
-DTEND:20260619T160000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 决赛\n阶段: 淘汰赛 胜
-	者组 决赛\n等级: \n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_670470
+UID:valorant_val_mc_795432_274d1441c0d0@a-ics
+SUMMARY:VCT 2027：太平洋开幕赛——越南预选赛: Shang vs Original Gaming
+DTSTAMP:20261129T153200Z
+DTSTART:20261130T110000Z
+DTEND:20261130T140000Z
+DESCRIPTION:赛事: VCT 2027：太平洋开幕赛——越南预选赛\n对阵: Shang vs Original Gaming\n赛制: B
+	O3\n轮次: 决赛\n阶段: 淘汰赛 败者组 决赛\n等级: B级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_795432
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_670476_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260619T160000Z
-DTEND:20260619T190000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 半决赛\n阶段: 淘汰赛 
-	败者组 半决赛\n等级: \n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_670476
+UID:valorant_val_mc_794606_ab9cd9b1683b@a-ics
+SUMMARY:VCT 2027：太平洋开幕赛——东南亚资格赛1: Jade Lions vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261130T120000Z
+DTEND:20261130T150000Z
+DESCRIPTION:赛事: VCT 2027：太平洋开幕赛——东南亚资格赛1\n对阵: Jade Lions vs TBD\n赛制: BO3\n轮
+	次: 总决赛\n阶段: 淘汰赛  总决赛\n等级: B级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_794606
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_670477_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260620T130000Z
-DTEND:20260620T173000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO5\n轮次: 决赛\n阶段: 淘汰赛 败
-	者组 决赛\n等级: \n预计时长: 4.5小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_670477
+UID:valorant_val_mc_795473_7130073c45c3@a-ics
+SUMMARY:VCT 2027：太平洋开幕赛 - 泰国资格赛1: XIP vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261130T130000Z
+DTEND:20261130T160000Z
+DESCRIPTION:赛事: VCT 2027：太平洋开幕赛 - 泰国资格赛1\n对阵: XIP vs TBD\n赛制: BO3\n轮次: 总决赛\
+	n阶段: 淘汰赛  总决赛\n等级: B级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_795473
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_670471_1780818332791@a-ics
-SUMMARY:无畏契约 伦敦大师赛 2026: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260621T130000Z
-DTEND:20260621T173000Z
-DESCRIPTION:赛事: 无畏契约 伦敦大师赛 2026\n对阵: TBD vs TBD\n赛制: BO5\n轮次: 总决赛\n阶段: 淘汰赛 
-	 总决赛\n等级: \n预计时长: 4.5小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_670471
+UID:valorant_val_mc_795426_5118cf72e131@a-ics
+SUMMARY:VCT 2027：太平洋开幕赛——越南预选赛: FCY vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261130T133000Z
+DTEND:20261130T163000Z
+DESCRIPTION:赛事: VCT 2027：太平洋开幕赛——越南预选赛\n对阵: FCY vs TBD\n赛制: BO3\n阶段: 淘汰赛  \
+	n等级: B级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_795426
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_676920_1780818332791@a-ics
-SUMMARY:挑战者2026：拉丁美洲南部ACE第二阶段: OXEN vs LEVA
-DTSTAMP:20260607T074532Z
-DTSTART:20260622T190000Z
-DTEND:20260622T220000Z
-DESCRIPTION:赛事: 挑战者2026：拉丁美洲南部ACE第二阶段\n对阵: OXEN vs LEVA\n赛制: BO3\n阶段: 小组赛\n
-	等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_676920
+UID:valorant_val_mc_754580_ddf1fdf2e7a5@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261130T160000Z
+DTEND:20261130T190000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 首轮
+	\n阶段: 淘汰赛 胜者组 首轮\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_754580
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_676921_1780818332791@a-ics
-SUMMARY:挑战者2026：拉丁美洲南部ACE第二阶段: KRÜ.B vs BESTIA
-DTSTAMP:20260607T074532Z
-DTSTART:20260622T220000Z
-DTEND:20260623T010000Z
-DESCRIPTION:赛事: 挑战者2026：拉丁美洲南部ACE第二阶段\n对阵: KRÜ.B vs BESTIA\n赛制: BO3\n阶段: 小组
-	赛\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_676921
+UID:valorant_val_mc_754579_f5effdc555c0@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261130T160000Z
+DTEND:20261130T190000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 首轮
+	\n阶段: 淘汰赛 胜者组 首轮\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_754579
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_678058_1780818332791@a-ics
-SUMMARY:挑战者2026：拉美北ACE第二阶段: AB3 vs CHI
-DTSTAMP:20260607T074532Z
-DTSTART:20260622T220000Z
-DTEND:20260623T010000Z
-DESCRIPTION:赛事: 挑战者2026：拉美北ACE第二阶段\n对阵: AB3 vs CHI\n赛制: BO3\n阶段: 常规赛\n等级: B
-	级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_678058
+UID:valorant_val_mc_754582_3da9859bc6a0@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261130T160000Z
+DTEND:20261130T190000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 首轮
+	\n阶段: 淘汰赛 胜者组 首轮\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_754582
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_678059_1780818332791@a-ics
-SUMMARY:挑战者2026：拉美北ACE第二阶段: FS vs LZR
-DTSTAMP:20260607T074532Z
-DTSTART:20260623T010000Z
-DTEND:20260623T040000Z
-DESCRIPTION:赛事: 挑战者2026：拉美北ACE第二阶段\n对阵: FS vs LZR\n赛制: BO3\n阶段: 常规赛\n等级: B级
-	\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_678059
+UID:valorant_val_mc_754581_e88cb059db76@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261130T160000Z
+DTEND:20261130T190000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 首轮
+	\n阶段: 淘汰赛 胜者组 首轮\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_754581
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_681796_1780818332791@a-ics
-SUMMARY:挑战者联赛2026日本分赛2: RC vs DIG
-DTSTAMP:20260607T074532Z
-DTSTART:20260623T070000Z
-DTEND:20260623T100000Z
-DESCRIPTION:赛事: 挑战者联赛2026日本分赛2\n对阵: RC vs DIG\n赛制: BO3\n阶段: 循环赛\n等级: B级\n预计
-	时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_681796
+UID:valorant_val_mc_793637_1c51678f570b@a-ics
+SUMMARY:VCT 2027：EMEA 启点赛 土耳其预选: Trigon Titans vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261130T173000Z
+DTEND:20261130T203000Z
+DESCRIPTION:赛事: VCT 2027：EMEA 启点赛 土耳其预选\n对阵: Trigon Titans vs TBD\n赛制: BO3\
+	n轮次: 决赛\n阶段: 小组赛 败者组 决赛\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_793637
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_681797_1780818332791@a-ics
-SUMMARY:挑战者联赛2026日本分赛2: CGZ vs INSM
-DTSTAMP:20260607T074532Z
-DTSTART:20260623T100000Z
-DTEND:20260623T130000Z
-DESCRIPTION:赛事: 挑战者联赛2026日本分赛2\n对阵: CGZ vs INSM\n赛制: BO3\n阶段: 循环赛\n等级: B级\n
-	预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_681797
+UID:valorant_val_mc_793642_d124773de611@a-ics
+SUMMARY:VCT 2027：EMEA 启点赛 土耳其预选: PCF vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261130T173000Z
+DTEND:20261130T203000Z
+DESCRIPTION:赛事: VCT 2027：EMEA 启点赛 土耳其预选\n对阵: PCF vs TBD\n赛制: BO3\n轮次: 决赛\n阶
+	段: 小组赛 败者组 决赛\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_793642
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_676922_1780818332791@a-ics
-SUMMARY:挑战者2026：拉丁美洲南部ACE第二阶段: KRUS vs ShindeN
-DTSTAMP:20260607T074532Z
-DTSTART:20260623T190000Z
-DTEND:20260623T220000Z
-DESCRIPTION:赛事: 挑战者2026：拉丁美洲南部ACE第二阶段\n对阵: KRUS vs ShindeN\n赛制: BO3\n阶段: 小组
-	赛\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_676922
+UID:valorant_val_mc_795448_6de5358ed67e@a-ics
+SUMMARY:全国大赛S7：决赛: FPX vs MXG
+DTSTAMP:20261129T153200Z
+DTSTART:20261201T040000Z
+DTEND:20261201T053000Z
+DESCRIPTION:赛事: 全国大赛S7：决赛\n对阵: FPX vs MXG\n赛制: BO1\n阶段: 小组赛\n等级: A级\n预计时长: 
+	1.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_795448
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_676923_1780818332791@a-ics
-SUMMARY:挑战者2026：拉丁美洲南部ACE第二阶段: 9z vs UW
-DTSTAMP:20260607T074532Z
-DTSTART:20260623T220000Z
-DTEND:20260624T010000Z
-DESCRIPTION:赛事: 挑战者2026：拉丁美洲南部ACE第二阶段\n对阵: 9z vs UW\n赛制: BO3\n阶段: 小组赛\n等级: 
-	C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_676923
+UID:valorant_val_mc_795452_6a0d0e25705f@a-ics
+SUMMARY:全国大赛S7：决赛: TBD vs ZOP
+DTSTAMP:20261129T153200Z
+DTSTART:20261201T040000Z
+DTEND:20261201T053000Z
+DESCRIPTION:赛事: 全国大赛S7：决赛\n对阵: TBD vs ZOP\n赛制: BO1\n阶段: 小组赛\n等级: A级\n预计时长: 
+	1.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_795452
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_678060_1780818332791@a-ics
-SUMMARY:挑战者2026：拉美北ACE第二阶段: STREAMER vs Fuego
-DTSTAMP:20260607T074532Z
-DTSTART:20260623T220000Z
-DTEND:20260624T010000Z
-DESCRIPTION:赛事: 挑战者2026：拉美北ACE第二阶段\n对阵: STREAMER vs Fuego\n赛制: BO3\n阶段: 常规赛
-	\n等级: B级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_678060
+UID:valorant_val_mc_795449_d52589943e9c@a-ics
+SUMMARY:全国大赛S7：决赛: WLH vs UR
+DTSTAMP:20261129T153200Z
+DTSTART:20261201T050000Z
+DTEND:20261201T063000Z
+DESCRIPTION:赛事: 全国大赛S7：决赛\n对阵: WLH vs UR\n赛制: BO1\n阶段: 小组赛\n等级: A级\n预计时长: 1
+	.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_795449
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_678061_1780818332791@a-ics
-SUMMARY:挑战者2026：拉美北ACE第二阶段: CTR vs LYON
-DTSTAMP:20260607T074532Z
-DTSTART:20260624T010000Z
-DTEND:20260624T040000Z
-DESCRIPTION:赛事: 挑战者2026：拉美北ACE第二阶段\n对阵: CTR vs LYON\n赛制: BO3\n阶段: 常规赛\n等级: 
-	B级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_678061
+UID:valorant_val_mc_795453_c1d89e9ba5b1@a-ics
+SUMMARY:全国大赛S7：决赛: Young vs NJB
+DTSTAMP:20261129T153200Z
+DTSTART:20261201T050000Z
+DTEND:20261201T063000Z
+DESCRIPTION:赛事: 全国大赛S7：决赛\n对阵: Young vs NJB\n赛制: BO1\n阶段: 小组赛\n等级: A级\n预计时长
+	: 1.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_795453
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_681798_1780818332791@a-ics
-SUMMARY:挑战者联赛2026日本分赛2: RID vs AGL
-DTSTAMP:20260607T074532Z
-DTSTART:20260624T070000Z
-DTEND:20260624T100000Z
-DESCRIPTION:赛事: 挑战者联赛2026日本分赛2\n对阵: RID vs AGL\n赛制: BO3\n阶段: 循环赛\n等级: B级\n预
-	计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_681798
+UID:valorant_val_mc_795454_83d7100dcf06@a-ics
+SUMMARY:全国大赛S7：决赛: VLG vs ZGT
+DTSTAMP:20261129T153200Z
+DTSTART:20261201T060000Z
+DTEND:20261201T073000Z
+DESCRIPTION:赛事: 全国大赛S7：决赛\n对阵: VLG vs ZGT\n赛制: BO1\n阶段: 小组赛\n等级: A级\n预计时长: 
+	1.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_795454
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_686202_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: ONG vs T1A
-DTSTAMP:20260607T074532Z
-DTSTART:20260624T080000Z
-DTEND:20260624T110000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: ONG vs T1A\n赛制: BO3\n阶段: 小组赛\n等级: C级
-	\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686202
+UID:valorant_val_mc_795450_8fb52120368f@a-ics
+SUMMARY:全国大赛S7：决赛: HVG vs DMY
+DTSTAMP:20261129T153200Z
+DTSTART:20261201T060000Z
+DTEND:20261201T073000Z
+DESCRIPTION:赛事: 全国大赛S7：决赛\n对阵: HVG vs DMY\n赛制: BO1\n阶段: 小组赛\n等级: A级\n预计时长: 
+	1.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_795450
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_681799_1780818332791@a-ics
-SUMMARY:挑战者联赛2026日本分赛2: FL vs IGZ
-DTSTAMP:20260607T074532Z
-DTSTART:20260624T100000Z
-DTEND:20260624T130000Z
-DESCRIPTION:赛事: 挑战者联赛2026日本分赛2\n对阵: FL vs IGZ\n赛制: BO3\n阶段: 循环赛\n等级: B级\n预计
-	时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_681799
+UID:valorant_val_mc_795451_030e2d99b3bd@a-ics
+SUMMARY:全国大赛S7：决赛: JXG vs AQ
+DTSTAMP:20261129T153200Z
+DTSTART:20261201T070000Z
+DTEND:20261201T083000Z
+DESCRIPTION:赛事: 全国大赛S7：决赛\n对阵: JXG vs AQ\n赛制: BO1\n阶段: 小组赛\n等级: A级\n预计时长: 1
+	.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_795451
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_686203_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: ARETE vs SWT
-DTSTAMP:20260607T074532Z
-DTSTART:20260624T110000Z
-DTEND:20260624T140000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: ARETE vs SWT\n赛制: BO3\n阶段: 小组赛\n等级: 
-	C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686203
+UID:valorant_val_mc_795455_9398e52072da@a-ics
+SUMMARY:全国大赛S7：决赛: A Team vs XXX
+DTSTAMP:20261129T153200Z
+DTSTART:20261201T070000Z
+DTEND:20261201T083000Z
+DESCRIPTION:赛事: 全国大赛S7：决赛\n对阵: A Team vs XXX\n赛制: BO1\n阶段: 小组赛\n等级: A级\n预计时
+	长: 1.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_795455
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_676924_1780818332791@a-ics
-SUMMARY:挑战者2026：拉丁美洲南部ACE第二阶段: KRÜ.B vs LEVA
-DTSTAMP:20260607T074532Z
-DTSTART:20260624T190000Z
-DTEND:20260624T220000Z
-DESCRIPTION:赛事: 挑战者2026：拉丁美洲南部ACE第二阶段\n对阵: KRÜ.B vs LEVA\n赛制: BO3\n阶段: 小组赛\
-	n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_676924
+UID:valorant_val_mc_754586_f0c2ef60151f@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261201T160000Z
+DTEND:20261201T190000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 首轮
+	\n阶段: 淘汰赛 败者组 首轮\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_754586
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_676925_1780818332791@a-ics
-SUMMARY:挑战者2026：拉丁美洲南部ACE第二阶段: UW vs KRUS
-DTSTAMP:20260607T074532Z
-DTSTART:20260624T220000Z
-DTEND:20260625T010000Z
-DESCRIPTION:赛事: 挑战者2026：拉丁美洲南部ACE第二阶段\n对阵: UW vs KRUS\n赛制: BO3\n阶段: 小组赛\n等级
-	: C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_676925
+UID:valorant_val_mc_754587_ad2babcf9f62@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261201T160000Z
+DTEND:20261201T190000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 首轮
+	\n阶段: 淘汰赛 败者组 首轮\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_754587
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_678062_1780818332791@a-ics
-SUMMARY:挑战者2026：拉美北ACE第二阶段: STREAMER vs AB3
-DTSTAMP:20260607T074532Z
-DTSTART:20260624T220000Z
-DTEND:20260625T010000Z
-DESCRIPTION:赛事: 挑战者2026：拉美北ACE第二阶段\n对阵: STREAMER vs AB3\n赛制: BO3\n阶段: 常规赛\n
-	等级: B级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_678062
+UID:valorant_val_mc_793735_4a01ee1a8488@a-ics
+SUMMARY:VCT 2027：美洲启点赛 北美预选: C9 vs QOR
+DTSTAMP:20261129T153200Z
+DTSTART:20261201T220000Z
+DTEND:20261202T010000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛 北美预选\n对阵: C9 vs QOR\n赛制: BO3\n轮次: 首轮\n阶段: 淘汰
+	赛 胜者组 首轮\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_793735
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_678063_1780818332791@a-ics
-SUMMARY:挑战者2026：拉美北ACE第二阶段: Fuego vs LYON
-DTSTAMP:20260607T074532Z
-DTSTART:20260625T010000Z
-DTEND:20260625T040000Z
-DESCRIPTION:赛事: 挑战者2026：拉美北ACE第二阶段\n对阵: Fuego vs LYON\n赛制: BO3\n阶段: 常规赛\n等级
-	: B级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_678063
+UID:valorant_val_mc_793736_4b41f782924f@a-ics
+SUMMARY:VCT 2027：美洲启点赛 北美预选: YFP vs OAF
+DTSTAMP:20261129T153200Z
+DTSTART:20261201T220000Z
+DTEND:20261202T010000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛 北美预选\n对阵: YFP vs OAF\n赛制: BO3\n轮次: 首轮\n阶段: 淘
+	汰赛 胜者组 首轮\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_793736
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_681800_1780818332791@a-ics
-SUMMARY:挑战者联赛2026日本分赛2: CGZ vs DIG
-DTSTAMP:20260607T074532Z
-DTSTART:20260625T070000Z
-DTEND:20260625T100000Z
-DESCRIPTION:赛事: 挑战者联赛2026日本分赛2\n对阵: CGZ vs DIG\n赛制: BO3\n阶段: 循环赛\n等级: B级\n预
-	计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_681800
+UID:valorant_val_mc_793737_df6b40e51efc@a-ics
+SUMMARY:VCT 2027：美洲启点赛 北美预选: NV vs WC
+DTSTAMP:20261129T153200Z
+DTSTART:20261202T003000Z
+DTEND:20261202T033000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛 北美预选\n对阵: NV vs WC\n赛制: BO3\n轮次: 首轮\n阶段: 淘汰赛
+	 胜者组 首轮\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_793737
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_686204_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: DK vs XC
-DTSTAMP:20260607T074532Z
-DTSTART:20260625T080000Z
-DTEND:20260625T110000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: DK vs XC\n赛制: BO3\n阶段: 小组赛\n等级: C级\n
-	预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686204
+UID:valorant_val_mc_793738_3db4629169fc@a-ics
+SUMMARY:VCT 2027：美洲启点赛 北美预选: SRB vs FAKE
+DTSTAMP:20261129T153200Z
+DTSTART:20261202T003000Z
+DTEND:20261202T033000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛 北美预选\n对阵: SRB vs FAKE\n赛制: BO3\n轮次: 首轮\n阶段: 
+	淘汰赛 胜者组 首轮\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_793738
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_681801_1780818332791@a-ics
-SUMMARY:挑战者联赛2026日本分赛2: INSM vs AGL
-DTSTAMP:20260607T074532Z
-DTSTART:20260625T100000Z
-DTEND:20260625T130000Z
-DESCRIPTION:赛事: 挑战者联赛2026日本分赛2\n对阵: INSM vs AGL\n赛制: BO3\n阶段: 循环赛\n等级: B级\n
-	预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_681801
+UID:valorant_val_mc_794132_1de6c97cf949@a-ics
+SUMMARY:VCT 2027：EMEA 启点赛 土耳其预选: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261202T143000Z
+DTEND:20261202T173000Z
+DESCRIPTION:赛事: VCT 2027：EMEA 启点赛 土耳其预选\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 首轮\n阶
+	段: 淘汰赛 胜者组 首轮\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_794132
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_686205_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: DRX.P vs GGA
-DTSTAMP:20260607T074532Z
-DTSTART:20260625T110000Z
-DTEND:20260625T140000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: DRX.P vs GGA\n赛制: BO3\n阶段: 小组赛\n等级: 
-	C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686205
+UID:valorant_val_mc_794133_03b977c1c60c@a-ics
+SUMMARY:VCT 2027：EMEA 启点赛 土耳其预选: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261202T173000Z
+DTEND:20261202T203000Z
+DESCRIPTION:赛事: VCT 2027：EMEA 启点赛 土耳其预选\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 首轮\n阶
+	段: 淘汰赛 胜者组 首轮\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_794133
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_676926_1780818332791@a-ics
-SUMMARY:挑战者2026：拉丁美洲南部ACE第二阶段: OXEN vs ShindeN
-DTSTAMP:20260607T074532Z
-DTSTART:20260625T190000Z
-DTEND:20260625T220000Z
-DESCRIPTION:赛事: 挑战者2026：拉丁美洲南部ACE第二阶段\n对阵: OXEN vs ShindeN\n赛制: BO3\n阶段: 小组
-	赛\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_676926
+UID:valorant_val_mc_793739_7e2e1ae578e2@a-ics
+SUMMARY:VCT 2027：美洲启点赛 北美预选: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261202T220000Z
+DTEND:20261203T010000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛 北美预选\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 半决赛\n阶段: 
+	淘汰赛 胜者组 半决赛\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_793739
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_676927_1780818332791@a-ics
-SUMMARY:挑战者2026：拉丁美洲南部ACE第二阶段: 9z vs BESTIA
-DTSTAMP:20260607T074532Z
-DTSTART:20260625T220000Z
-DTEND:20260626T010000Z
-DESCRIPTION:赛事: 挑战者2026：拉丁美洲南部ACE第二阶段\n对阵: 9z vs BESTIA\n赛制: BO3\n阶段: 小组赛\n
-	等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_676927
+UID:valorant_val_mc_793743_cb9299c43a44@a-ics
+SUMMARY:VCT 2027：美洲启点赛 北美预选: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261202T220000Z
+DTEND:20261203T010000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛 北美预选\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 首轮\n阶段: 淘
+	汰赛 败者组 首轮\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_793743
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_678064_1780818332791@a-ics
-SUMMARY:挑战者2026：拉美北ACE第二阶段: CHI vs LZR
-DTSTAMP:20260607T074532Z
-DTSTART:20260625T220000Z
-DTEND:20260626T010000Z
-DESCRIPTION:赛事: 挑战者2026：拉美北ACE第二阶段\n对阵: CHI vs LZR\n赛制: BO3\n阶段: 常规赛\n等级: B
-	级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_678064
+UID:valorant_val_mc_793744_40354cbfef27@a-ics
+SUMMARY:VCT 2027：美洲启点赛 北美预选: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261203T003000Z
+DTEND:20261203T033000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛 北美预选\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 首轮\n阶段: 淘
+	汰赛 败者组 首轮\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_793744
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_678065_1780818332791@a-ics
-SUMMARY:挑战者2026：拉美北ACE第二阶段: CTR vs FS
-DTSTAMP:20260607T074532Z
-DTSTART:20260626T010000Z
-DTEND:20260626T040000Z
-DESCRIPTION:赛事: 挑战者2026：拉美北ACE第二阶段\n对阵: CTR vs FS\n赛制: BO3\n阶段: 常规赛\n等级: B级
-	\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_678065
+UID:valorant_val_mc_793740_520a6ed351c4@a-ics
+SUMMARY:VCT 2027：美洲启点赛 北美预选: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261203T003000Z
+DTEND:20261203T033000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛 北美预选\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 半决赛\n阶段: 
+	淘汰赛 胜者组 半决赛\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_793740
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_681802_1780818332791@a-ics
-SUMMARY:挑战者联赛2026日本分赛2: RC vs IGZ
-DTSTAMP:20260607T074532Z
-DTSTART:20260626T070000Z
-DTEND:20260626T100000Z
-DESCRIPTION:赛事: 挑战者联赛2026日本分赛2\n对阵: RC vs IGZ\n赛制: BO3\n阶段: 循环赛\n等级: B级\n预计
-	时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_681802
+UID:valorant_val_mc_794134_20fe827f4bef@a-ics
+SUMMARY:VCT 2027：EMEA 启点赛 土耳其预选: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261203T143000Z
+DTEND:20261203T173000Z
+DESCRIPTION:赛事: VCT 2027：EMEA 启点赛 土耳其预选\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 决赛\n阶
+	段: 淘汰赛 胜者组 决赛\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_794134
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_686206_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: T1A vs SWT
-DTSTAMP:20260607T074532Z
-DTSTART:20260626T080000Z
-DTEND:20260626T110000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: T1A vs SWT\n赛制: BO3\n阶段: 小组赛\n等级: C级
-	\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686206
+UID:valorant_val_mc_754584_8dd37c6658de@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261203T160000Z
+DTEND:20261203T190000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 半决
+	赛\n阶段: 淘汰赛 胜者组 半决赛\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_754584
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_686207_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: ARETE vs ONG
-DTSTAMP:20260607T074532Z
-DTSTART:20260626T080000Z
-DTEND:20260626T110000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: ARETE vs ONG\n赛制: BO3\n阶段: 小组赛\n等级: 
-	C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686207
+UID:valorant_val_mc_754583_ae2601828c95@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261203T160000Z
+DTEND:20261203T190000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 半决
+	赛\n阶段: 淘汰赛 胜者组 半决赛\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_754583
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_681803_1780818332791@a-ics
-SUMMARY:挑战者联赛2026日本分赛2: RID vs FL
-DTSTAMP:20260607T074532Z
-DTSTART:20260626T100000Z
-DTEND:20260626T130000Z
-DESCRIPTION:赛事: 挑战者联赛2026日本分赛2\n对阵: RID vs FL\n赛制: BO3\n阶段: 循环赛\n等级: B级\n预计
-	时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_681803
+UID:valorant_val_mc_794136_79b708914fca@a-ics
+SUMMARY:VCT 2027：EMEA 启点赛 土耳其预选: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261203T173000Z
+DTEND:20261203T203000Z
+DESCRIPTION:赛事: VCT 2027：EMEA 启点赛 土耳其预选\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 首轮\n阶
+	段: 淘汰赛 败者组 首轮\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_794136
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_686208_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: XC vs GGA
-DTSTAMP:20260607T074532Z
-DTSTART:20260626T110000Z
-DTEND:20260626T140000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: XC vs GGA\n赛制: BO3\n阶段: 小组赛\n等级: C级\
-	n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686208
+UID:valorant_val_mc_792050_c695e8576a14@a-ics
+SUMMARY:VCT 2027：美洲启点赛  巴西资格赛季后赛: TBD vs FXW
+DTSTAMP:20261129T153200Z
+DTSTART:20261203T200000Z
+DTEND:20261203T230000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛  巴西资格赛季后赛\n对阵: TBD vs FXW\n赛制: BO3\n轮次: 第2轮\
+	n阶段: 淘汰赛 败者组 第2轮\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_792050
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_686209_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: DK vs DRX.P
-DTSTAMP:20260607T074532Z
-DTSTART:20260626T110000Z
-DTEND:20260626T140000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: DK vs DRX.P\n赛制: BO3\n阶段: 小组赛\n等级: C
-	级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686209
+UID:valorant_val_mc_794845_8138372eb707@a-ics
+SUMMARY:VCT 2027：美洲开幕赛 - 拉美南区资格赛: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261203T220000Z
+DTEND:20261204T010000Z
+DESCRIPTION:赛事: VCT 2027：美洲开幕赛 - 拉美南区资格赛\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 首轮\n
+	阶段: 淘汰赛 败者组 首轮\n等级: B级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_794845
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_681804_1780818332791@a-ics
-SUMMARY:挑战者联赛2026日本分赛2: CGZ vs AGL
-DTSTAMP:20260607T074532Z
-DTSTART:20260627T070000Z
-DTEND:20260627T100000Z
-DESCRIPTION:赛事: 挑战者联赛2026日本分赛2\n对阵: CGZ vs AGL\n赛制: BO3\n阶段: 循环赛\n等级: B级\n预
-	计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_681804
+UID:valorant_val_mc_793746_3a18adfe1b5a@a-ics
+SUMMARY:VCT 2027：美洲启点赛 北美预选: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261203T220000Z
+DTEND:20261204T010000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛 北美预选\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 第2轮\n阶段: 
+	淘汰赛 败者组 第2轮\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_793746
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_681805_1780818332791@a-ics
-SUMMARY:挑战者联赛2026日本分赛2: DIG vs IGZ
-DTSTAMP:20260607T074532Z
-DTSTART:20260627T100000Z
-DTEND:20260627T130000Z
-DESCRIPTION:赛事: 挑战者联赛2026日本分赛2\n对阵: DIG vs IGZ\n赛制: BO3\n阶段: 循环赛\n等级: B级\n预
-	计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_681805
+UID:valorant_val_mc_792051_3e299d3e69bb@a-ics
+SUMMARY:VCT 2027：美洲启点赛  巴西资格赛季后赛: TBD vs Mafia
+DTSTAMP:20261129T153200Z
+DTSTART:20261203T230000Z
+DTEND:20261204T020000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛  巴西资格赛季后赛\n对阵: TBD vs Mafia\n赛制: BO3\n轮次: 第2
+	轮\n阶段: 淘汰赛 败者组 第2轮\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_792051
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_681807_1780818332791@a-ics
-SUMMARY:挑战者联赛2026日本分赛2: RC vs RID
-DTSTAMP:20260607T074532Z
-DTSTART:20260627T100000Z
-DTEND:20260627T130000Z
-DESCRIPTION:赛事: 挑战者联赛2026日本分赛2\n对阵: RC vs RID\n赛制: BO3\n阶段: 循环赛\n等级: B级\n预计
-	时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_681807
+UID:valorant_val_mc_793745_28a6209a8658@a-ics
+SUMMARY:VCT 2027：美洲启点赛 北美预选: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261204T003000Z
+DTEND:20261204T033000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛 北美预选\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 第2轮\n阶段: 
+	淘汰赛 败者组 第2轮\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_793745
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_681806_1780818332791@a-ics
-SUMMARY:挑战者联赛2026日本分赛2: INSM vs FL
-DTSTAMP:20260607T074532Z
-DTSTART:20260628T070000Z
-DTEND:20260628T100000Z
-DESCRIPTION:赛事: 挑战者联赛2026日本分赛2\n对阵: INSM vs FL\n赛制: BO3\n阶段: 循环赛\n等级: B级\n预
-	计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_681806
+UID:valorant_val_mc_794843_086c2fea2e13@a-ics
+SUMMARY:VCT 2027：美洲开幕赛 - 拉美南区资格赛: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261204T010000Z
+DTEND:20261204T040000Z
+DESCRIPTION:赛事: VCT 2027：美洲开幕赛 - 拉美南区资格赛\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 决赛\n
+	阶段: 淘汰赛 胜者组 决赛\n等级: B级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_794843
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_686210_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: DRX.P vs ARETE
-DTSTAMP:20260607T074532Z
-DTSTART:20260701T080000Z
-DTEND:20260701T110000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: DRX.P vs ARETE\n赛制: BO3\n阶段: 小组赛\n等级
-	: C级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686210
+UID:valorant_val_mc_794137_5fde0846b7eb@a-ics
+SUMMARY:VCT 2027：EMEA 启点赛 土耳其预选: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261204T150000Z
+DTEND:20261204T193000Z
+DESCRIPTION:赛事: VCT 2027：EMEA 启点赛 土耳其预选\n对阵: TBD vs TBD\n赛制: BO5\n轮次: 决赛\n阶
+	段: 淘汰赛 败者组 决赛\n等级: A级\n预计时长: 4.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_794137
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_686211_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: T1A vs XC
-DTSTAMP:20260607T074532Z
-DTSTART:20260701T110000Z
-DTEND:20260701T140000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: T1A vs XC\n赛制: BO3\n阶段: 小组赛\n等级: C级\
-	n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686211
+UID:valorant_val_mc_792052_4bf3a6ee6953@a-ics
+SUMMARY:VCT 2027：美洲启点赛  巴西资格赛季后赛: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261204T200000Z
+DTEND:20261204T230000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛  巴西资格赛季后赛\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 决赛\n
+	阶段: 淘汰赛 胜者组 决赛\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_792052
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_686212_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: GGA vs DK
-DTSTAMP:20260607T074532Z
-DTSTART:20260702T080000Z
-DTEND:20260702T110000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: GGA vs DK\n赛制: BO3\n阶段: 小组赛\n等级: C级\
-	n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686212
+UID:valorant_val_mc_794184_15a2729208ab@a-ics
+SUMMARY:VCT 2027：美洲启点赛  拉丁美洲北部资格赛季后赛: CTR vs CHI
+DTSTAMP:20261129T153200Z
+DTSTART:20261204T220000Z
+DTEND:20261205T010000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛  拉丁美洲北部资格赛季后赛\n对阵: CTR vs CHI\n赛制: BO3\n轮次: 
+	第1轮\n阶段: 淘汰赛 败者组 第1轮\n等级: \n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_794184
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_686213_1780818332791@a-ics
-SUMMARY:挑战者2026：韩国WDG分裂赛2: SWT vs ONG
-DTSTAMP:20260607T074532Z
-DTSTART:20260702T110000Z
-DTEND:20260702T140000Z
-DESCRIPTION:赛事: 挑战者2026：韩国WDG分裂赛2\n对阵: SWT vs ONG\n赛制: BO3\n阶段: 小组赛\n等级: C级
-	\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_686213
+UID:valorant_val_mc_793741_3f5c44216250@a-ics
+SUMMARY:VCT 2027：美洲启点赛 北美预选: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261204T220000Z
+DTEND:20261205T010000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛 北美预选\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 决赛\n阶段: 淘
+	汰赛 胜者组 决赛\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_793741
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_684631_1780818332791@a-ics
-SUMMARY:挑战者2026：东南亚分区2: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260703T080000Z
-DTEND:20260703T110000Z
-DESCRIPTION:赛事: 挑战者2026：东南亚分区2\n对阵: TBD vs TBD\n赛制: BO3\n等级: C级\n预计时长: 3小时\
-	n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_684631
+UID:valorant_val_mc_792053_05f9abc62fc4@a-ics
+SUMMARY:VCT 2027：美洲启点赛  巴西资格赛季后赛: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261204T230000Z
+DTEND:20261205T020000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛  巴西资格赛季后赛\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 半决赛\
+	n阶段: 淘汰赛 败者组 半决赛\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_792053
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_684637_1780818332791@a-ics
-SUMMARY:挑战者2026：东南亚分区2: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260703T110000Z
-DTEND:20260703T140000Z
-DESCRIPTION:赛事: 挑战者2026：东南亚分区2\n对阵: TBD vs TBD\n赛制: BO3\n等级: C级\n预计时长: 3小时\
-	n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_684637
+UID:valorant_val_mc_793747_3f3eca934c91@a-ics
+SUMMARY:VCT 2027：美洲启点赛 北美预选: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261205T003000Z
+DTEND:20261205T033000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛 北美预选\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 半决赛\n阶段: 
+	淘汰赛 败者组 半决赛\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_793747
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_684638_1780818332791@a-ics
-SUMMARY:挑战者2026：东南亚分区2: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260704T080000Z
-DTEND:20260704T123000Z
-DESCRIPTION:赛事: 挑战者2026：东南亚分区2\n对阵: TBD vs TBD\n赛制: BO5\n等级: C级\n预计时长: 4.5小
-	时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_684638
+UID:valorant_val_mc_794182_be327ec17a48@a-ics
+SUMMARY:VCT 2027：美洲启点赛  拉丁美洲北部资格赛季后赛: LEONS vs Fuego
+DTSTAMP:20261129T153200Z
+DTSTART:20261205T010000Z
+DTEND:20261205T040000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛  拉丁美洲北部资格赛季后赛\n对阵: LEONS vs Fuego\n赛制: BO3\n
+	轮次: 第2轮\n阶段: 淘汰赛 胜者组 第2轮\n等级: \n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_794182
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_675268_1780818332791@a-ics
-SUMMARY:挑战者2026：日本赛季总决赛: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260705T070000Z
-DTEND:20260705T100000Z
-DESCRIPTION:赛事: 挑战者2026：日本赛季总决赛\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 预选赛\n阶段: 预选赛 
-	预选赛\n等级: B级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_675268
+UID:valorant_val_mc_792054_9fe0d2ce6bf8@a-ics
+SUMMARY:VCT 2027：美洲启点赛  巴西资格赛季后赛: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261205T200000Z
+DTEND:20261206T003000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛  巴西资格赛季后赛\n对阵: TBD vs TBD\n赛制: BO5\n轮次: 决赛\n
+	阶段: 淘汰赛 败者组 决赛\n等级: A级\n预计时长: 4.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_792054
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_684632_1780818332791@a-ics
-SUMMARY:挑战者2026：东南亚分区2: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260705T080000Z
-DTEND:20260705T123000Z
-DESCRIPTION:赛事: 挑战者2026：东南亚分区2\n对阵: TBD vs TBD\n赛制: BO5\n等级: C级\n预计时长: 4.5小
-	时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_684632
+UID:valorant_val_mc_794185_c8a58afd5372@a-ics
+SUMMARY:VCT 2027：美洲启点赛  拉丁美洲北部资格赛季后赛: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261205T220000Z
+DTEND:20261206T023000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛  拉丁美洲北部资格赛季后赛\n对阵: TBD vs TBD\n赛制: BO5\n轮次: 
+	第2轮\n阶段: 淘汰赛 败者组 第2轮\n等级: \n预计时长: 4.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_794185
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_675269_1780818332791@a-ics
-SUMMARY:挑战者2026：日本赛季总决赛: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260705T100000Z
-DTEND:20260705T130000Z
-DESCRIPTION:赛事: 挑战者2026：日本赛季总决赛\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 预选赛\n阶段: 预选赛 
-	预选赛\n等级: B级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_675269
+UID:valorant_val_mc_794846_89bdaa0d172c@a-ics
+SUMMARY:VCT 2027：美洲开幕赛 - 拉美南区资格赛: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261205T220000Z
+DTEND:20261206T023000Z
+DESCRIPTION:赛事: VCT 2027：美洲开幕赛 - 拉美南区资格赛\n对阵: TBD vs TBD\n赛制: BO5\n轮次: 决赛\n
+	阶段: 淘汰赛 败者组 决赛\n等级: B级\n预计时长: 4.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_794846
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_675270_1780818332791@a-ics
-SUMMARY:挑战者2026：日本赛季总决赛: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260724T160000Z
-DTEND:20260724T190000Z
-DESCRIPTION:赛事: 挑战者2026：日本赛季总决赛\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 半决赛\n阶段: 淘汰赛 
-	半决赛\n等级: B级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_675270
+UID:valorant_val_mc_793748_b5c026467099@a-ics
+SUMMARY:VCT 2027：美洲启点赛 北美预选: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261205T220000Z
+DTEND:20261206T023000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛 北美预选\n对阵: TBD vs TBD\n赛制: BO5\n轮次: 决赛\n阶段: 淘
+	汰赛 败者组 决赛\n等级: A级\n预计时长: 4.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_793748
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_675271_1780818332791@a-ics
-SUMMARY:挑战者2026：日本赛季总决赛: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260724T160000Z
-DTEND:20260724T190000Z
-DESCRIPTION:赛事: 挑战者2026：日本赛季总决赛\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 半决赛\n阶段: 淘汰赛 
-	半决赛\n等级: B级\n预计时长: 3小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_675271
+UID:valorant_val_mc_794135_61d289d9bb0d@a-ics
+SUMMARY:VCT 2027：EMEA 启点赛 土耳其预选: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261206T150000Z
+DTEND:20261206T193000Z
+DESCRIPTION:赛事: VCT 2027：EMEA 启点赛 土耳其预选\n对阵: TBD vs TBD\n赛制: BO5\n轮次: 总决赛\n
+	阶段: 淘汰赛  总决赛\n等级: A级\n预计时长: 4.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_794135
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
 END:VEVENT
 BEGIN:VEVENT
-UID:valorant_val_mc_675272_1780818332791@a-ics
-SUMMARY:挑战者2026：日本赛季总决赛: TBD vs TBD
-DTSTAMP:20260607T074532Z
-DTSTART:20260725T160000Z
-DTEND:20260725T203000Z
-DESCRIPTION:赛事: 挑战者2026：日本赛季总决赛\n对阵: TBD vs TBD\n赛制: BO5\n轮次: 总决赛\n阶段: 淘汰赛 
-	总决赛\n等级: B级\n预计时长: 4.5小时\n数据来源: 5EPlay
-URL:https://event.5eplay.com/val/session/val_mc_675272
+UID:valorant_val_mc_792551_3aec2c6b8407@a-ics
+SUMMARY:冠军巡回赛 2027 EMEA赛区: MENA资格赛: Mix My Miks vs No Org No Problem
+DTSTAMP:20261129T153200Z
+DTSTART:20261206T160000Z
+DTEND:20261206T190000Z
+DESCRIPTION:赛事: 冠军巡回赛 2027 EMEA赛区: MENA资格赛\n对阵: Mix My Miks vs No Org No Pr
+	oblem\n赛制: BO3\n轮次: 总决赛\n阶段: 淘汰赛 总决赛\n等级: A级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_792551
+LOCATION:5EPlay 赛事平台
+STATUS:CONFIRMED
+CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
+END:VEVENT
+BEGIN:VEVENT
+UID:valorant_val_mc_754590_2c6fd6b19352@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261206T160000Z
+DTEND:20261206T190000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 第2
+	轮\n阶段: 淘汰赛 败者组 第2轮\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_754590
+LOCATION:5EPlay 赛事平台
+STATUS:CONFIRMED
+CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
+END:VEVENT
+BEGIN:VEVENT
+UID:valorant_val_mc_754589_1be000fa28f2@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261206T160000Z
+DTEND:20261206T190000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 第2
+	轮\n阶段: 淘汰赛 败者组 第2轮\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_754589
+LOCATION:5EPlay 赛事平台
+STATUS:CONFIRMED
+CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
+END:VEVENT
+BEGIN:VEVENT
+UID:valorant_val_mc_792055_3c8477729ab7@a-ics
+SUMMARY:VCT 2027：美洲启点赛  巴西资格赛季后赛: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261206T200000Z
+DTEND:20261207T003000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛  巴西资格赛季后赛\n对阵: TBD vs TBD\n赛制: BO5\n轮次: 总决赛\
+	n阶段: 淘汰赛  总决赛\n等级: A级\n预计时长: 4.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_792055
+LOCATION:5EPlay 赛事平台
+STATUS:CONFIRMED
+CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
+END:VEVENT
+BEGIN:VEVENT
+UID:valorant_val_mc_794183_7df07e53ad5b@a-ics
+SUMMARY:VCT 2027：美洲启点赛  拉丁美洲北部资格赛季后赛: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261206T220000Z
+DTEND:20261207T023000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛  拉丁美洲北部资格赛季后赛\n对阵: TBD vs TBD\n赛制: BO5\n阶段: 
+	淘汰赛  \n等级: \n预计时长: 4.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_794183
+LOCATION:5EPlay 赛事平台
+STATUS:CONFIRMED
+CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
+END:VEVENT
+BEGIN:VEVENT
+UID:valorant_val_mc_794844_a37067361007@a-ics
+SUMMARY:VCT 2027：美洲开幕赛 - 拉美南区资格赛: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261206T220000Z
+DTEND:20261207T023000Z
+DESCRIPTION:赛事: VCT 2027：美洲开幕赛 - 拉美南区资格赛\n对阵: TBD vs TBD\n赛制: BO5\n轮次: 总决赛\
+	n阶段: 淘汰赛  总决赛\n等级: B级\n预计时长: 4.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_794844
+LOCATION:5EPlay 赛事平台
+STATUS:CONFIRMED
+CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
+END:VEVENT
+BEGIN:VEVENT
+UID:valorant_val_mc_793742_bfad7beb38e2@a-ics
+SUMMARY:VCT 2027：美洲启点赛 北美预选: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261206T220000Z
+DTEND:20261207T023000Z
+DESCRIPTION:赛事: VCT 2027：美洲启点赛 北美预选\n对阵: TBD vs TBD\n赛制: BO5\n阶段: 淘汰赛  \n等级
+	: A级\n预计时长: 4.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_793742
+LOCATION:5EPlay 赛事平台
+STATUS:CONFIRMED
+CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
+END:VEVENT
+BEGIN:VEVENT
+UID:valorant_val_mc_754591_ff9bd90e7275@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261208T160000Z
+DTEND:20261208T190000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 半决
+	赛\n阶段: 淘汰赛 败者组 半决赛\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_754591
+LOCATION:5EPlay 赛事平台
+STATUS:CONFIRMED
+CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
+END:VEVENT
+BEGIN:VEVENT
+UID:valorant_val_mc_754585_2fdcc953b206@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261208T160000Z
+DTEND:20261208T190000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 决赛
+	\n阶段: 淘汰赛 胜者组 决赛\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_754585
+LOCATION:5EPlay 赛事平台
+STATUS:CONFIRMED
+CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
+END:VEVENT
+BEGIN:VEVENT
+UID:valorant_val_mc_754592_5a30ff1e87c0@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261213T160000Z
+DTEND:20261213T190000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: TBD vs TBD\n赛制: BO3\n轮次: 决赛
+	\n阶段: 淘汰赛 败者组 决赛\n等级: C级\n预计时长: 3小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_754592
+LOCATION:5EPlay 赛事平台
+STATUS:CONFIRMED
+CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)
+END:VEVENT
+BEGIN:VEVENT
+UID:valorant_val_mc_754593_5a50bd5bdd4a@a-ics
+SUMMARY:Spike系列2026：EMEA汇集赛 - DACH: TBD vs TBD
+DTSTAMP:20261129T153200Z
+DTSTART:20261217T160000Z
+DTEND:20261217T203000Z
+DESCRIPTION:赛事: Spike系列2026：EMEA汇集赛 - DACH\n对阵: TBD vs TBD\n赛制: BO5\n轮次: 总决
+	赛\n阶段: 淘汰赛  总决赛\n等级: C级\n预计时长: 4.5小时\n数据来源: 5EPlay
+URL:https://event.5eplay.com/val/session/val_mc_754593
 LOCATION:5EPlay 赛事平台
 STATUS:CONFIRMED
 CATEGORIES:SPORTS,ESPORTS,Valorant (无畏契约)

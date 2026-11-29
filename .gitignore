@@ -1,7 +1,26 @@
 node_modules/
+
+# 仅忽略 release/ 根目录的临时 JSON；子目录 JSON 缓存是上游跟踪文件，需提交
 release/*.json
 release/*.csv
+
 __pycache__/
 *.pyc
+
+# 本地密钥（如后续接入 XHH_COOKIE 等）
 .env
+*.env
+!.env.example
+
+# 本地留存/讨论材料，不提交
+自己留存不合并/
+
+# 内部说明文档兜底（已移入“自己留存不合并/”）
+README情况.md
+PR说明.md
+PR_BODY.md
+
+# 本地日志与系统文件
+*.log
 .DS_Store
+Thumbs.db
