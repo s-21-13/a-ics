@@ -5,8 +5,15 @@ import { log } from './logger.js';
 
 const DAY_MS = 86_400_000;
 const DEFAULT_TOLERANCE_MS = DAY_MS;
-const DEFAULT_LOOKAHEAD_DAYS = 90;
-const DEFAULT_MAX_CACHE_AGE_DAYS = 7;
+
+function envDays(name, fallback) {
+  const value = Number(process.env[name] ?? fallback);
+  return Number.isFinite(value) && value > 0 ? value : fallback;
+}
+
+/** 前瞻天数，可用 A_ICS_LOOKAHEAD_DAYS 调整 */
+export const LOOKAHEAD_DAYS = envDays('A_ICS_LOOKAHEAD_DAYS', 30);
+const DEFAULT_MAX_CACHE_AGE_DAYS = envDays('A_ICS_MAX_CACHE_AGE_DAYS', 7);
 
 function toMillis(value, isSeconds = false) {
   if (value == null) return NaN;
@@ -31,6 +38,13 @@ export function eventEndMs(ev) {
   return Number.isFinite(end) ? end : eventStartMs(ev);
 }
 
+/** 双方对阵均未确定（TBD/待定）的占位比赛；单方未定仍保留 */
+export function hasUndecidedMatchup(ev) {
+  if (!ev || !('team1' in ev) || !('team2' in ev)) return false;
+  const isTBD = value => /^(TBD|待定|to be determined)$/i.test(String(value ?? '').trim());
+  return isTBD(ev.team1) && isTBD(ev.team2);
+}
+
 /**
  * 是否属于“未来赛事日历”：结束时间不早于 now - 容忍窗口，且开始时间不晚于 now + 前瞻天数。
  * 跨天赛事按结束时间判断，未开始状态不再是唯一依据。
@@ -39,8 +53,10 @@ export function isUpcoming(ev, options = {}) {
   const {
     now = Date.now(),
     toleranceMs = DEFAULT_TOLERANCE_MS,
-    lookaheadDays = DEFAULT_LOOKAHEAD_DAYS,
+    lookaheadDays = LOOKAHEAD_DAYS,
+    hideUndecided = true,
   } = options;
+  if (hideUndecided && hasUndecidedMatchup(ev)) return false;
   const start = eventStartMs(ev);
   if (!Number.isFinite(start)) return false;
   return eventEndMs(ev) >= now - toleranceMs && start <= now + lookaheadDays * DAY_MS;
@@ -69,8 +85,7 @@ export class BaseScraper {
     this.name = name;
     this.outDir = outDir;
     this.cacheFile = `${outDir}/${name}.json`;
-    const days = Number(process.env.A_ICS_MAX_CACHE_AGE_DAYS ?? DEFAULT_MAX_CACHE_AGE_DAYS);
-    this.maxCacheAgeMs = (Number.isFinite(days) && days > 0 ? days : DEFAULT_MAX_CACHE_AGE_DAYS) * DAY_MS;
+    this.maxCacheAgeMs = DEFAULT_MAX_CACHE_AGE_DAYS * DAY_MS;
   }
 
   /** 子类必须实现：返回 { events, metadata } */
@@ -136,4 +151,4 @@ export class BaseScraper {
   }
 }
 
-export default { BaseScraper, filterUpcoming, isUpcoming, upcomingMonths };
+export default { BaseScraper, filterUpcoming, isUpcoming, hasUndecidedMatchup, upcomingMonths, LOOKAHEAD_DAYS };

@@ -1,7 +1,7 @@
 // 5EPlay 通用爬虫 — CSGO / Dota2 / Valorant
 // 注：LoL 和 Overwatch 5EPlay 不支持，使用独立数据源
 import { fetchJSON } from '../lib/fetch.js';
-import { BaseScraper, filterUpcoming } from '../lib/scraper.js';
+import { BaseScraper, filterUpcoming, LOOKAHEAD_DAYS } from '../lib/scraper.js';
 import { generateICS, toDateArray, uid } from '../lib/ics.js';
 
 const API = 'https://app.5eplay.com/api/tournament/session_list';
@@ -14,7 +14,6 @@ const HEADERS = {
 // 只抓未来赛程；翻页直到超出前瞻窗口或达到上限，避免旧代码把未来赛程截在前 200 场
 const MAX_PAGES = 6;
 const PAGE_SIZE = 200;
-const LOOKAHEAD_DAYS = 90;
 const DAY_MS = 86_400_000;
 
 // 已验证的 game_type 映射
