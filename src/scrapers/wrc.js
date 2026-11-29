@@ -1,7 +1,7 @@
 // WRC 世界拉力锦标赛 — wrc.com / Wikipedia 双源
 import { load } from 'cheerio';
 import { fetchText } from '../lib/fetch.js';
-import { BaseScraper } from '../lib/scraper.js';
+import { BaseScraper, filterUpcoming } from '../lib/scraper.js';
 import { generateICS, uid } from '../lib/ics.js';
 
 const MONTHS = { JAN:1,FEB:2,MAR:3,APR:4,MAY:5,JUN:6,JUL:7,AUG:8,SEP:9,OCT:10,NOV:11,DEC:12,
@@ -141,11 +141,7 @@ export class WRCScraper extends BaseScraper {
   }
 
   generateICS(data) {
-    const now = Date.now() - 3600000;
-    const upcoming = data.events.filter(ev => {
-      const d = ev.startDate instanceof Date ? ev.startDate : new Date(ev.startDate);
-      return d.getTime() > now;
-    });
+    const upcoming = filterUpcoming(data.events);
 
     const icsEvents = upcoming.map(ev => {
       const sd = ev.startDate instanceof Date ? ev.startDate : new Date(ev.startDate);

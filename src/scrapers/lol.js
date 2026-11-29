@@ -1,6 +1,6 @@
 // 英雄联盟 — lolesports.com 官方 API
 import { fetchJSON } from '../lib/fetch.js';
-import { BaseScraper } from '../lib/scraper.js';
+import { BaseScraper, filterUpcoming } from '../lib/scraper.js';
 import { generateICS, toDateArray, uid } from '../lib/ics.js';
 
 const API = 'https://esports-api.lolesports.com/persisted/gw/getSchedule';
@@ -120,7 +120,7 @@ export class LoLScraper extends BaseScraper {
   }
 
   generateICS(data) {
-    const upcoming = data.events.filter(e => e.status === '未开始');
+    const upcoming = filterUpcoming(data.events);
     const skipped = data.events.length - upcoming.length;
 
     const icsEvents = upcoming.map(ev => ({
@@ -147,7 +147,7 @@ export class LoLScraper extends BaseScraper {
       outPath: `${this.outDir}/lol.ics`
     });
 
-    console.log(`  跳过 ${skipped} 场非"未开始"状态的比赛`);
+    console.log(`  跳过 ${skipped} 场不在未来窗口内的比赛`);
   }
 }
 

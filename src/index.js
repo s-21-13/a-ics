@@ -1,5 +1,6 @@
 // 主入口 — 统一调度所有爬虫（8 个赛事源）
 import { log } from './lib/logger.js';
+import { filterUpcoming } from './lib/scraper.js';
 import { WRCScraper } from './scrapers/wrc.js';
 import { F1Scraper } from './scrapers/f1.js';
 import { FiveEPlayScraper } from './scrapers/fiveeplay.js';
@@ -57,7 +58,10 @@ async function runOne(key) {
   }
 
   if (data.failed) {
-    log('error', `[${key.toUpperCase()}] 所有数据源均失败，未生成 ICS`);
+    log('error', `[${key.toUpperCase()}] 所有数据源均失败，写入空日历以清除旧事件`);
+    // 不再保留上一次的 ICS：否则已过期事件会继续被订阅方拉取
+    scraper.generateICS(data);
+    _printSummary(key, data);
     return { ok: false };
   }
 
@@ -92,14 +96,15 @@ function _instantiate(ctor) {
 }
 
 function _printSummary(key, data) {
-  const preview = data.events.slice(0, 3);
+  const events = filterUpcoming(data.events);
+  const preview = events.slice(0, 3);
   for (const ev of preview) {
     const label = ev.title || ev.race || '';
     const d = ev.startDate || (ev.startTimestamp ? new Date(ev.startTimestamp * 1000) : null);
     const ds = d ? d.toISOString().slice(0, 10) : '???';
     console.log(`    ${ds}  ${label}`);
   }
-  if (data.events.length > 3) console.log(`    ... 共 ${data.events.length} 条`);
+  if (events.length > 3) console.log(`    ... 共 ${events.length} 条未来赛事`);
   if (data.stale) console.log(`    ⚠️ 缓存数据（数据源可能失效）`);
 }
 

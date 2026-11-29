@@ -1,6 +1,6 @@
 // 2026 美加墨世界杯 — ESPN API (主源) + 小黑盒 (备用，需 Cookie)
 import { fetchJSON } from '../lib/fetch.js';
-import { BaseScraper } from '../lib/scraper.js';
+import { BaseScraper, filterUpcoming, upcomingMonths } from '../lib/scraper.js';
 import { generateICS, toDateArray, uid } from '../lib/ics.js';
 
 const ESPN_API = 'https://site.web.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard';
@@ -17,20 +17,27 @@ export class WorldCupScraper extends BaseScraper {
   async scrape() {
     const events = [];
 
-    // 主源：ESPN API
-    try {
-      const data = await fetchJSON(
-        `${ESPN_API}?limit=200&dates=20260601-20260731`,
-        {},
-        { retries: 2, timeout: 15_000 }
-      );
+    // 主源：ESPN API。日期窗口滚动，不再写死 2026-06 ~ 2026-07
+    const seen = new Set();
+    for (const month of upcomingMonths(3)) {
+      try {
+        const data = await fetchJSON(
+          `${ESPN_API}?limit=200&dates=${month}`,
+          {},
+          { retries: 1, timeout: 15_000 }
+        );
 
-      for (const ev of (data?.events || [])) {
-        const parsed = this.parseESPNEvent(ev);
-        if (parsed) events.push(parsed);
+        for (const ev of (data?.events || [])) {
+          if (ev.id && seen.has(ev.id)) continue;
+          const parsed = this.parseESPNEvent(ev);
+          if (parsed) {
+            events.push(parsed);
+            if (ev.id) seen.add(ev.id);
+          }
+        }
+      } catch (err) {
+        console.error(`  ESPN ${month} 抓取失败: ${err.message}`);
       }
-    } catch (err) {
-      console.error(`  ESPN API 失败: ${err.message}`);
     }
 
     // 备用源：小黑盒（当前需登录态，预留接口）
@@ -124,7 +131,7 @@ export class WorldCupScraper extends BaseScraper {
   }
 
   generateICS(data) {
-    const upcoming = data.events.filter(e => e.status === '未开始');
+    const upcoming = filterUpcoming(data.events);
     const skipped = data.events.length - upcoming.length;
 
     const icsEvents = upcoming.map(ev => ({
@@ -158,7 +165,7 @@ export class WorldCupScraper extends BaseScraper {
       outPath: `${this.outDir}/worldcup.ics`
     });
 
-    console.log(`  跳过 ${skipped} 场非"未开始"的比赛`);
+    console.log(`  跳过 ${skipped} 场不在未来窗口内的比赛`);
   }
 }
 

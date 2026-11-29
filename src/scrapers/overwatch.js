@@ -1,5 +1,5 @@
 // 守望先锋 OWCS — 三源：Camoufox 实时 + 小黑盒历史 + 缓存
-import { BaseScraper } from '../lib/scraper.js';
+import { BaseScraper, filterUpcoming } from '../lib/scraper.js';
 import { fetchJSON } from '../lib/fetch.js';
 import { generateICS, toDateArray, uid } from '../lib/ics.js';
 
@@ -164,10 +164,7 @@ export class OverwatchScraper extends BaseScraper {
   }
 
   generateICS(data) {
-    const upcoming = data.events.filter(e => {
-      const d = e.startDate instanceof Date ? e.startDate : new Date(e.startDate);
-      return e.status === '未开始' && d.getTime() > Date.now() - 3600000;
-    });
+    const upcoming = filterUpcoming(data.events);
     const icsEvents = upcoming.map(ev => {
       const sd = ev.startDate instanceof Date ? ev.startDate : new Date(ev.startDate);
       const ed = ev.endDate instanceof Date ? ev.endDate : new Date(ev.endDate || sd.getTime() + 2 * 3600000);
@@ -179,7 +176,7 @@ export class OverwatchScraper extends BaseScraper {
       };
     });
     generateICS({ title: '守望先锋 OWCS 赛事日历', events: icsEvents, outPath: `${this.outDir}/overwatch.ics` });
-    console.log(`  跳过 ${data.events.length - upcoming.length} 场已结束/过去的比赛`);
+    console.log(`  跳过 ${data.events.length - upcoming.length} 场不在未来窗口内的比赛`);
   }
 }
 

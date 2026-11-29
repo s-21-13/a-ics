@@ -1,7 +1,7 @@
 // F1 一级方程式 — 从 f1calendar.com 抓取赛程
 import { load } from 'cheerio';
 import { fetchText } from '../lib/fetch.js';
-import { BaseScraper } from '../lib/scraper.js';
+import { BaseScraper, filterUpcoming } from '../lib/scraper.js';
 import { generateICS, toDateArray, uid } from '../lib/ics.js';
 
 const URL = 'https://f1calendar.com/zh';
@@ -91,8 +91,7 @@ export class F1Scraper extends BaseScraper {
   }
 
   generateICS(data) {
-    const now = Date.now() - 3600000;
-    const upcoming = data.events.filter(ev => ev.startDate.getTime() > now);
+    const upcoming = filterUpcoming(data.events);
 
     const icsEvents = upcoming.map(ev => ({
       title: ev.title,

@@ -1,7 +1,7 @@
 // 5EPlay 通用爬虫 — CSGO / Dota2 / Valorant
 // 注：LoL 和 Overwatch 5EPlay 不支持，使用独立数据源
 import { fetchJSON } from '../lib/fetch.js';
-import { BaseScraper } from '../lib/scraper.js';
+import { BaseScraper, filterUpcoming } from '../lib/scraper.js';
 import { generateICS, toDateArray, uid } from '../lib/ics.js';
 
 const API = 'https://app.5eplay.com/api/tournament/session_list';
@@ -10,9 +10,12 @@ const HEADERS = {
   Origin: 'https://event.5eplay.com',
 };
 
-// 限制：每个状态最多取 5 页（200 场），避免超时
-const MAX_PAGES = 5;
-const PAGE_SIZE = 40;
+// game_status=1 是未来赛程（按开始时间升序），game_status=2 是历史赛程（降序）
+// 只抓未来赛程；翻页直到超出前瞻窗口或达到上限，避免旧代码把未来赛程截在前 200 场
+const MAX_PAGES = 6;
+const PAGE_SIZE = 200;
+const LOOKAHEAD_DAYS = 90;
+const DAY_MS = 86_400_000;
 
 // 已验证的 game_type 映射
 export const GAME_CONFIG = {
@@ -37,38 +40,42 @@ export class FiveEPlayScraper extends BaseScraper {
 
   async scrape() {
     const allMatches = [];
+    const seen = new Set();
+    const windowEnd = Date.now() + LOOKAHEAD_DAYS * DAY_MS;
 
-    for (const gameStatus of [1, 2]) {
-      let page = 1;
-      while (page <= MAX_PAGES) {
-        try {
-          const params = new URLSearchParams({
-            game_type: String(this.config.gameType),
-            grades: '',
-            page: String(page),
-            limit: String(PAGE_SIZE),
-            game_status: String(gameStatus),
-            _: String(Date.now()),
-          });
+    for (let page = 1; page <= MAX_PAGES; page++) {
+      try {
+        const params = new URLSearchParams({
+          game_type: String(this.config.gameType),
+          grades: '',
+          page: String(page),
+          limit: String(PAGE_SIZE),
+          game_status: '1',
+          _: String(Date.now()),
+        });
 
-          const data = await fetchJSON(`${API}?${params}`, { headers: HEADERS }, { retries: 2, timeout: 15_000 });
-          if (!data?.success || !data?.data?.matches) break;
+        const data = await fetchJSON(`${API}?${params}`, { headers: HEADERS }, { retries: 1, timeout: 20_000 });
+        if (!data?.success || !data?.data?.matches) break;
 
-          const { matches, total } = data.data;
-          if (!matches.length) break;
+        const { matches } = data.data;
+        if (!matches.length) break;
 
-          for (const item of matches) {
-            const parsed = this.parseMatch(item, gameStatus);
-            if (parsed) allMatches.push(parsed);
-          }
-
-          if (total <= page * PAGE_SIZE) break;
-          page++;
-          await sleep(300 + Math.random() * 700);
-        } catch (err) {
-          console.error(`  5EPlay [${this.config.label}] p${page} 失败: ${err.message}`);
-          break;
+        const parsed = matches
+          .map(item => this.parseMatch(item, 1))
+          .filter(Boolean);
+        for (const ev of parsed) {
+          if (ev.id && seen.has(ev.id)) continue;
+          if (ev.id) seen.add(ev.id);
+          allMatches.push(ev);
         }
+
+        // API 按开始时间升序，最后一页已超出前瞻窗口即可停止
+        const last = parsed.at(-1);
+        if (last && last.startTimestamp * 1000 > windowEnd) break;
+        await sleep(300 + Math.random() * 700);
+      } catch (err) {
+        console.error(`  5EPlay [${this.config.label}] p${page} 失败: ${err.message}`);
+        break;
       }
     }
 
@@ -140,7 +147,7 @@ export class FiveEPlayScraper extends BaseScraper {
   }
 
   generateICS(data) {
-    const upcoming = data.events.filter(e => e.status === '未开始');
+    const upcoming = filterUpcoming(data.events);
     const skipped = data.events.length - upcoming.length;
 
     const icsEvents = upcoming.map(ev => ({
@@ -170,7 +177,7 @@ export class FiveEPlayScraper extends BaseScraper {
       outPath: `${this.outDir}/${this.name}.ics`
     });
 
-    console.log(`  跳过 ${skipped} 场非"未开始"状态的比赛`);
+    console.log(`  跳过 ${skipped} 场不在未来窗口内的比赛`);
   }
 }
 
