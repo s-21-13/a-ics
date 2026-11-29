@@ -29,8 +29,8 @@
       "team1": "MDR",
       "team2": "EP",
       "format": "BO3",
-      "status": "未开始",
-      "statusCode": "0",
+      "status": "进行中",
+      "statusCode": "1",
       "apiStatus": 1,
       "grade": "A级",
       "roundName": "",
@@ -48,14 +48,33 @@
       "team1": "WIP",
       "team2": "F9 Eicar",
       "format": "BO3",
-      "status": "未开始",
-      "statusCode": "0",
+      "status": "进行中",
+      "statusCode": "1",
       "apiStatus": 1,
       "grade": "A级",
       "roundName": "",
       "stageDesc": "小组赛",
       "score": "0-0",
       "title": "VCT 2027：EMEA开幕赛——欧洲资格赛: WIP vs F9 Eicar"
+    },
+    {
+      "id": "val_mc_772856",
+      "startTimestamp": 1795968000,
+      "startDate": "2026-11-29T16:00:00.000Z",
+      "endDate": "2026-11-29T19:00:00.000Z",
+      "duration": 3,
+      "tournament": "Spike系列2026：EMEA汇集赛 - DACH",
+      "team1": "GSH",
+      "team2": "SGE",
+      "format": "BO3",
+      "status": "未开始",
+      "statusCode": "0",
+      "apiStatus": 1,
+      "grade": "C级",
+      "roundName": "",
+      "stageDesc": "小组赛",
+      "score": "0-0",
+      "title": "Spike系列2026：EMEA汇集赛 - DACH: GSH vs SGE"
     },
     {
       "id": "val_mc_772853",
@@ -96,25 +115,6 @@
       "title": "Spike系列2026：EMEA汇集赛 - DACH: HooK Esport vs INT"
     },
     {
-      "id": "val_mc_772856",
-      "startTimestamp": 1795971600,
-      "startDate": "2026-11-29T17:00:00.000Z",
-      "endDate": "2026-11-29T20:00:00.000Z",
-      "duration": 3,
-      "tournament": "Spike系列2026：EMEA汇集赛 - DACH",
-      "team1": "GSH",
-      "team2": "SGE",
-      "format": "BO3",
-      "status": "未开始",
-      "statusCode": "0",
-      "apiStatus": 1,
-      "grade": "C级",
-      "roundName": "",
-      "stageDesc": "小组赛",
-      "score": "0-0",
-      "title": "Spike系列2026：EMEA汇集赛 - DACH: GSH vs SGE"
-    },
-    {
       "id": "val_mc_772855",
       "startTimestamp": 1795971600,
       "startDate": "2026-11-29T17:00:00.000Z",
@@ -132,25 +132,6 @@
       "stageDesc": "小组赛",
       "score": "0-0",
       "title": "Spike系列2026：EMEA汇集赛 - DACH: R4G vs Förma Boyz"
-    },
-    {
-      "id": "val_mc_772858",
-      "startTimestamp": 1795971600,
-      "startDate": "2026-11-29T17:00:00.000Z",
-      "endDate": "2026-11-29T20:00:00.000Z",
-      "duration": 3,
-      "tournament": "Spike系列2026：EMEA汇集赛 - DACH",
-      "team1": "Brest Esport",
-      "team2": "Lootlake City",
-      "format": "BO3",
-      "status": "未开始",
-      "statusCode": "0",
-      "apiStatus": 1,
-      "grade": "C级",
-      "roundName": "",
-      "stageDesc": "小组赛",
-      "score": "0-0",
-      "title": "Spike系列2026：EMEA汇集赛 - DACH: Brest Esport vs Lootlake City"
     },
     {
       "id": "val_mc_793641",
@@ -1466,7 +1447,7 @@
   ],
   "metadata": {
     "source": "5EPlay API",
-    "scrapedAt": "2026-11-29T15:32:00.190Z",
-    "total": 77
+    "scrapedAt": "2026-11-29T16:01:35.059Z",
+    "total": 76
   }
 }

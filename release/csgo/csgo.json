@@ -1,25 +1,6 @@
 {
   "events": [
     {
-      "id": "csgo_mc_2400904",
-      "startTimestamp": 1795953600,
-      "startDate": "2026-11-29T12:00:00.000Z",
-      "endDate": "2026-11-29T15:00:00.000Z",
-      "duration": 3,
-      "tournament": "Exort Fiesta Series 系列赛 第4季",
-      "team1": "PCIFIC",
-      "team2": "ex-INOX",
-      "format": "BO3",
-      "status": "进行中",
-      "statusCode": "1",
-      "apiStatus": 1,
-      "grade": "其他",
-      "roundName": "半决赛",
-      "stageDesc": "淘汰赛 半决赛",
-      "score": "1-1",
-      "title": "Exort Fiesta Series 系列赛 第4季: PCIFIC vs ex-INOX"
-    },
-    {
       "id": "csgo_mc_2400816",
       "startTimestamp": 1795964400,
       "startDate": "2026-11-29T15:00:00.000Z",
@@ -35,7 +16,7 @@
       "grade": "其他",
       "roundName": "决赛",
       "stageDesc": "小组赛 败者组 决赛",
-      "score": "0-0",
+      "score": "1-0",
       "title": "CCT 2026 欧洲系列赛 第16季 封闭预选: Honvéd vs Azuolas"
     },
     {
@@ -56,6 +37,25 @@
       "stageDesc": "淘汰赛 季军赛",
       "score": "0-0",
       "title": "CIS电竞联赛 CyberClash 女子赛第一赛季: El macaron vs DesperateGirls"
+    },
+    {
+      "id": "csgo_mc_2400905",
+      "startTimestamp": 1795964400,
+      "startDate": "2026-11-29T15:00:00.000Z",
+      "endDate": "2026-11-29T18:00:00.000Z",
+      "duration": 3,
+      "tournament": "Exort Fiesta Series 系列赛 第4季",
+      "team1": "QUAZAR",
+      "team2": "Revise",
+      "format": "BO3",
+      "status": "进行中",
+      "statusCode": "1",
+      "apiStatus": 1,
+      "grade": "其他",
+      "roundName": "",
+      "stageDesc": "",
+      "score": "0-0",
+      "title": "Exort Fiesta Series 系列赛 第4季: QUAZAR vs Revise"
     },
     {
       "id": "csgo_mc_2400670",
@@ -3347,7 +3347,7 @@
   ],
   "metadata": {
     "source": "5EPlay API",
-    "scrapedAt": "2026-11-29T15:33:34.881Z",
+    "scrapedAt": "2026-11-29T16:01:31.381Z",
     "total": 176
   }
 }
