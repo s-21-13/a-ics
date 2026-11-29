@@ -11,7 +11,7 @@ export class NBAScraper extends BaseScraper {
   async scrape() {
     const events = [];
     const seen = new Set();
-    for (const month of upcomingMonths(2)) {
+    for (const month of upcomingMonths(4)) {
       try {
         const data = await fetchJSON(`${API}?limit=300&dates=${month}`, {}, { retries: 1, timeout: 15_000 });
         for (const ev of (data?.events || [])) {

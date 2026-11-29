@@ -12,7 +12,7 @@ function envDays(name, fallback) {
 }
 
 /** 前瞻天数，可用 A_ICS_LOOKAHEAD_DAYS 调整 */
-export const LOOKAHEAD_DAYS = envDays('A_ICS_LOOKAHEAD_DAYS', 30);
+export const LOOKAHEAD_DAYS = envDays('A_ICS_LOOKAHEAD_DAYS', 90);
 const DEFAULT_MAX_CACHE_AGE_DAYS = envDays('A_ICS_MAX_CACHE_AGE_DAYS', 7);
 
 function toMillis(value, isSeconds = false) {

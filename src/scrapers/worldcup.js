@@ -19,7 +19,7 @@ export class WorldCupScraper extends BaseScraper {
 
     // 主源：ESPN API。日期窗口滚动，不再写死 2026-06 ~ 2026-07
     const seen = new Set();
-    for (const month of upcomingMonths(2)) {
+    for (const month of upcomingMonths(4)) {
       try {
         const data = await fetchJSON(
           `${ESPN_API}?limit=200&dates=${month}`,

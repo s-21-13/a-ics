@@ -67,10 +67,10 @@ node src/index.js nba  # NBA
 
 ## 时间窗口与 UID
 
-- ICS 只保留结束时间不早于当前时间 1 天、开始时间不晚于当前时间 30 天的赛事（可用 `A_ICS_LOOKAHEAD_DAYS` 调整）；跨天赛事按结束日判断
+- ICS 只保留结束时间不早于当前时间 1 天、开始时间不晚于当前时间 90 天的赛事（可用 `A_ICS_LOOKAHEAD_DAYS` 调整）；跨天赛事按结束日判断
 - 任一方对阵为 `TBD` / `待定` 的比赛都不写入日历（可用 `filterUpcoming(ev, { hideTBD: false })` 关闭该过滤）
 - 不再依赖上游 `未开始` 状态过滤，比赛开赛后仍会短暂保留，过期后自然退出
-- ESPN（NBA / 世界杯）按 `YYYYMM` 滚动抓取当月及下一个月；5EPlay 只抓 `game_status=1` 的未来赛程
+- ESPN（NBA / 世界杯）按 `YYYYMM` 滚动抓取当月及之后三个月；5EPlay 只抓 `game_status=1` 的未来赛程（上游目前只提供约两周）
 - UID 由事件标识哈希生成，跨次刷新保持稳定，下游按 UID 去重不会重复入库
 
 ## 项目结构
