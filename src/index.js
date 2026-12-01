@@ -1,4 +1,4 @@
-// 主入口 — 统一调度所有爬虫（8 个赛事源）
+// 主入口 — 统一调度所有爬虫（10 个赛事源）
 import { log } from './lib/logger.js';
 import { filterUpcoming } from './lib/scraper.js';
 import { WRCScraper } from './scrapers/wrc.js';
@@ -8,6 +8,7 @@ import { LoLScraper } from './scrapers/lol.js';
 import { OverwatchScraper } from './scrapers/overwatch.js';
 import { NBAScraper } from './scrapers/nba.js';
 import { WorldCupScraper } from './scrapers/worldcup.js';
+import { CBAScraper } from './scrapers/cba.js';
 
 /**
  * 爬虫注册表
@@ -23,13 +24,14 @@ const REGISTRY = {
   overwatch: { primary: OverwatchScraper },
   worldcup:  { primary: WorldCupScraper },
   nba:       { primary: NBAScraper },
+  cba:       { primary: CBAScraper },
 };
 
 const HELP_MSG = `
 用法: node src/index.js [赛事]
 
 可选参数（不传则跑全部）:
-  wrc  f1  csgo  dota2  lol  valorant  overwatch  worldcup
+  wrc  f1  csgo  dota2  lol  valorant  overwatch  worldcup  nba  cba
 `.trim();
 
 async function runOne(key) {
@@ -73,7 +75,7 @@ async function runOne(key) {
 async function runAll() {
   console.log('═'.repeat(50));
   console.log('  a-ics — 赛事日历 ICS 生成器 v2');
-  console.log('  WRC · F1 · CS:GO · Dota2 · LoL · Valorant · OW · WorldCup · NBA');
+  console.log('  WRC · F1 · CS:GO · Dota2 · LoL · Valorant · OW · WorldCup · NBA · CBA');
   console.log('═'.repeat(50));
 
   let ok = 0, fail = 0;

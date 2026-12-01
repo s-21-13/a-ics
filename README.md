@@ -1,8 +1,8 @@
 # a-ics — 赛事日历 ICS 生成器 v2
 
-自动抓取赛事日历并生成 **ICS 格式** 订阅文件。Node.js 重写，9 个数据源，支持 GitHub Actions 自动更新。
+自动抓取赛事日历并生成 **ICS 格式** 订阅文件。Node.js 重写，10 个数据源，支持 GitHub Actions 自动更新。
 
-## 支持的赛事（9 个）
+## 支持的赛事（10 个）
 
 | # | 赛事 | 数据源 | 状态 |
 |---|------|--------|------|
@@ -15,6 +15,7 @@
 | 🎮 | OWCS 守望先锋冠军系列赛 | ow.blizzard.cn（Camoufox 渲染） | ✅ |
 | 🏆 | 2026 美加墨世界杯 | ESPN API | ✅ |
 | 🏀 | NBA | ESPN API | ✅ |
+| 🏀 | CBA 中国男子篮球职业联赛 | CBA 官方网站 | ✅ |
 
 ## 订阅日历
 
@@ -31,6 +32,7 @@
 | OWCS | [ICS](https://Miku196.github.io/a-ics/release/overwatch/overwatch.ics) | [加速](https://gh-proxy.com/https://Miku196.github.io/a-ics/release/overwatch/overwatch.ics) |
 | 世界杯 | [ICS](https://Miku196.github.io/a-ics/release/worldcup/worldcup.ics) | [加速](https://gh-proxy.com/https://Miku196.github.io/a-ics/release/worldcup/worldcup.ics) |
 | NBA | [ICS](https://Miku196.github.io/a-ics/release/nba/nba.ics) | [加速](https://gh-proxy.com/https://Miku196.github.io/a-ics/release/nba/nba.ics) |
+| CBA | [ICS](https://Miku196.github.io/a-ics/release/cba/cba.ics) | [加速](https://gh-proxy.com/https://Miku196.github.io/a-ics/release/cba/cba.ics) |
 
 ## 部署步骤
 
@@ -54,7 +56,8 @@ npm run lol
 npm run valorant
 npm run overwatch
 npm run worldcup
-node src/index.js nba  # NBA
+npm run nba
+npm run cba
 ```
 
 ## 容错机制
@@ -70,7 +73,7 @@ node src/index.js nba  # NBA
 - ICS 只保留结束时间不早于当前时间 1 天、开始时间不晚于当前时间 90 天的赛事（可用 `A_ICS_LOOKAHEAD_DAYS` 调整）；跨天赛事按结束日判断
 - 任一方对阵为 `TBD` / `待定` 的比赛都不写入日历（可用 `filterUpcoming(ev, { hideTBD: false })` 关闭该过滤）
 - 不再依赖上游 `未开始` 状态过滤，比赛开赛后仍会短暂保留，过期后自然退出
-- ESPN（NBA / 世界杯）按 `YYYYMM` 滚动抓取当月及之后三个月；5EPlay 只抓 `game_status=1` 的未来赛程（上游目前只提供约两周）
+- ESPN（NBA / 世界杯）按 `YYYYMM` 滚动抓取当月及之后三个月；5EPlay 只抓 `game_status=1` 的未来赛程（上游目前只提供约两周）；CBA 官网一次返回整季，ICS 只保留未来 180 天
 - UID 由事件标识哈希生成，跨次刷新保持稳定，下游按 UID 去重不会重复入库
 
 ## 项目结构
@@ -82,7 +85,7 @@ src/
     ics.js        ICS 日历生成（ics 库）
     logger.js     带时间戳日志
     scraper.js    爬虫基类（缓存/降级）
-  scrapers/       9 个爬虫
+  scrapers/       10 个爬虫
     wrc.js        WRC (cheerio)
     f1.js         F1 (cheerio)
     fiveeplay.js  5EPlay 通用 (CS:GO/Dota2/Valorant)
@@ -90,6 +93,7 @@ src/
     overwatch.js  OWCS (Camoufox 渲染)
     worldcup.js   世界杯 (ESPN API)
     nba.js        NBA (ESPN API)
+    cba.js        CBA (CBA 官方网站)
   index.js        CLI 入口
 release/          ICS + JSON 缓存
 ```
